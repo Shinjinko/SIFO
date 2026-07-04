@@ -1,0 +1,7 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="COMMON">
+		<CBX_INST_ENTRY INSTANCE_NAME="|COMMON|ram:inst2|lpm_ram_dq2:inst|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_r9a1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|COMMON|rom:inst|lpm_rom2:inst|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_6751.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

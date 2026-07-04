@@ -1,0 +1,15 @@
+Analysis & Synthesis Status : Successful - Mon Oct 20 21:09:39 2025
+Quartus II Version : 9.1 Build 222 10/21/2009 SJ Web Edition
+Revision Name : IP
+Top-level Entity Name : IP
+Family : Stratix II
+Logic utilization : N/A
+    Combinational ALUTs : 10
+    Dedicated logic registers : 10
+Total registers : 10
+Total pins : 23
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 9-bit elements : 0
+Total PLLs : 0
+Total DLLs : 0

@@ -1,0 +1,110 @@
+GED
+
+	Undo Commands
+	     1.	Resize
+	     2.	Move
+	     3.	Move
+	     4.	Move
+	     5.	Move
+	     6.	Move
+	     7.	Move
+	     8.	Move
+	     9.	Rotate 90
+	    10.	Paste
+	    11.	Delete
+	    12.	Move
+	    13.	Move
+	    14.	Move
+	    15.	Move
+	    16.	Move
+	    17.	Move
+	    18.	Move
+	    19.	Move
+	    20.	Move
+	    21.	Move
+	    22.	Move
+	    23.	Move
+	    24.	Move
+	    25.	Properties
+	    26.	Resize
+	    27.	Delete
+	    28.	Resize
+	    29.	Move
+	    30.	Move
+	    31.	Move
+	    32.	Move
+	    33.	Move
+	    34.	Move
+	    35.	Resize
+	    36.	Delete
+	    37.	Move
+	    38.	Delete
+	    39.	Move
+	    40.	Paste
+	    41.	Properties
+	    42.	Delete
+	    43.	Move
+	    44.	Delete
+	    45.	Move
+	    46.	Paste
+	    47.	Properties
+	    48.	Resize
+	    49.	Insert Node
+	    50.	Properties
+	    51.	Properties
+	    52.	Move
+	    53.	Move
+	    54.	Move
+	    55.	Paste
+	    56.	Move
+	    57.	Paste
+	    58.	Move
+	    59.	Paste
+	    60.	Move
+	    61.	Rotate 90
+	    62.	Paste
+	    63.	Delete
+	    64.	Move
+	    65.	Move
+	    66.	Rotate 90
+	    67.	Delete
+	    68.	Move
+	    69.	Paste
+	    70.	Move
+	    71.	Flip Vertical
+	    72.	Move
+	    73.	Rotate 90
+	    74.	Move
+	    75.	Paste
+	    76.	Delete
+	    77.	Resize
+	    78.	Delete
+	    79.	Properties
+	    80.	Update Symbol or Block
+	    81.	Properties
+	    82.	Move
+	    83.	Move
+	    84.	Move
+	    85.	Move
+	    86.	Properties
+	    87.	Resize
+	    88.	Delete
+	    89.	Insert Node
+	    90.	Move
+	    91.	Paste
+	    92.	Insert Node
+	    93.	Delete
+	    94.	Delete
+	    95.	Delete
+	    96.	Delete
+	    97.	Move
+	    98.	Move
+	    99.	Move
+
+
+GED
+
+	Undo Commands
+	     1.	Update Symbol or Block
+
+

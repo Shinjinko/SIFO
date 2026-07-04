@@ -1,0 +1,34 @@
+|demultiplexer1_8
+O0 <= and0.DB_MAX_OUTPUT_PORT_TYPE
+S2 => inst21.IN0
+S2 => and4.IN0
+S2 => and5.IN0
+S2 => and6.IN1
+S2 => and7.IN1
+S1 => inst22.IN0
+S1 => and2.IN1
+S1 => and3.IN1
+S1 => and6.IN0
+S1 => and7.IN0
+S0 => inst23.IN0
+S0 => and1.IN2
+S0 => and3.IN2
+S0 => and5.IN2
+S0 => and7.IN2
+DATA_input => and0.IN3
+DATA_input => and1.IN3
+DATA_input => and2.IN3
+DATA_input => and3.IN3
+DATA_input => and4.IN3
+DATA_input => and5.IN3
+DATA_input => and6.IN3
+DATA_input => and7.IN3
+O1 <= and1.DB_MAX_OUTPUT_PORT_TYPE
+O2 <= and2.DB_MAX_OUTPUT_PORT_TYPE
+O3 <= and3.DB_MAX_OUTPUT_PORT_TYPE
+O4 <= and4.DB_MAX_OUTPUT_PORT_TYPE
+O5 <= and5.DB_MAX_OUTPUT_PORT_TYPE
+O6 <= and6.DB_MAX_OUTPUT_PORT_TYPE
+O7 <= and7.DB_MAX_OUTPUT_PORT_TYPE
+
+

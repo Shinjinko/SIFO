@@ -1,0 +1,36 @@
+--------------------------------------------------------------------------------------
+Timing Analyzer Summary
+--------------------------------------------------------------------------------------
+
+Type           : Worst-case tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 14.063 ns
+From           : divider_block_3:inst1|lpm_counter0:inst|lpm_counter:lpm_counter_component|cntr_04i:auto_generated|safe_q[3]
+To             : DCa[1]
+From Clock     : clk
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Clock Setup: 'clk'
+Slack          : N/A
+Required Time  : None
+Actual Time    : 398.41 MHz ( period = 2.510 ns )
+From           : divider_block_2:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component|cntr_r3i:auto_generated|safe_q[0]
+To             : divider_block_2:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component|cntr_r3i:auto_generated|safe_q[2]
+From Clock     : clk
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Total number of failed paths
+Slack          : 
+Required Time  : 
+Actual Time    : 
+From           : 
+To             : 
+From Clock     : 
+To Clock       : 
+Failed Paths   : 0
+
+--------------------------------------------------------------------------------------
+

@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="commands">
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_constant3:inst3|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_tf6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|POH:inst2|lpm_decode0:inst5|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_8bf.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_constant10:inst24|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_dh6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_constant6:inst27|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_qf6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|POH:inst2|lpm_dff4:inst2|lpm_ff:lpm_ff_component|lpm_constant:ac" CBX_FILE_NAME="lpm_constant_q84.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ROM:inst1|lpm_rom0:inst2|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_vh71.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_constant8:inst8|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_3e6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_mux2:inst11|lpm_mux:lpm_mux_component" CBX_FILE_NAME="mux_4oc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|POH:inst2|lpm_mux1:inst|lpm_mux:lpm_mux_component" CBX_FILE_NAME="mux_0oc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_add_sub0:inst49|lpm_add_sub:lpm_add_sub_component" CBX_FILE_NAME="add_sub_3ph.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_constant1:inst|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_3g6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_constant5:inst31|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_vf6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_counter4:inst16|lpm_counter:lpm_counter_component" CBX_FILE_NAME="cntr_plh.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_decode6:inst14|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_p7f.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|RAM:inst|lpm_ram_dq0:inst1|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_kkc1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_constant4:inst6|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_6g6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_decode8:inst13|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_u7f.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|POH:inst2|lpm_decode3:inst6|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_e9f.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ROM:inst1|lpm_decode7:inst4|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_8bf.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst4|lpm_constant2:inst1|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_4g6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|RAM:inst|lpm_decode1:inst2|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_8bf.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

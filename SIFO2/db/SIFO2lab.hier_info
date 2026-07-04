@@ -1,0 +1,32 @@
+|SIFO2lab
+D <= Block2:inst11.clk_D
+clk => Block1:inst.clk
+clk_in <= Block1:inst.clk_in
+
+
+|SIFO2lab|Block2:inst11
+clk_D <= inst135.DB_MAX_OUTPUT_PORT_TYPE
+clk_in => inst18.CLK
+clk_in => inst20.CLK
+clk_in => inst21.CLK
+clk_in => inst22.CLK
+clk_in => inst2.CLK
+
+
+|SIFO2lab|Block2:inst11|LPM_CONSTANT:inst19
+result[0] <= <VCC>
+
+
+|SIFO2lab|Block1:inst
+clk_in <= inst21.DB_MAX_OUTPUT_PORT_TYPE
+clk => inst11.CLK
+clk => inst7.CLK
+clk => inst8.CLK
+clk => inst14.CLK
+clk => inst9.CLK
+
+
+|SIFO2lab|Block1:inst|LPM_CONSTANT:inst12
+result[0] <= <VCC>
+
+

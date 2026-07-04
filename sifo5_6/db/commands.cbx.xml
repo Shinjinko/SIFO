@@ -1,0 +1,45 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="commands">
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant15:inst75|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_rf6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|STACK:inst2|lpm_decode12:inst3|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_8bf.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant10:inst20|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_2g6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant2:inst1|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_4g6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ROM:inst1|lpm_rom0:inst2|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_2i71.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|STACK:inst2|lpm_constant18:inst39|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_bh6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ALU:inst4|lpm_decode10:inst1|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_8bf.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_mux2:inst11|lpm_mux:lpm_mux_component" CBX_FILE_NAME="mux_jpc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|POH:inst6|lpm_mux1:inst|lpm_mux:lpm_mux_component" CBX_FILE_NAME="mux_2oc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ALU:inst4|lpm_counter8:inst25|lpm_counter:lpm_counter_component" CBX_FILE_NAME="cntr_s3i.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ALU:inst4|lpm_mult1:inst5|lpm_mult:lpm_mult_component|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add|lpm_add_sub:adder[0]" CBX_FILE_NAME="add_sub_3dh.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_add_sub0:inst49|lpm_add_sub:lpm_add_sub_component" CBX_FILE_NAME="add_sub_1ph.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant11:inst21|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_5g6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_counter4:inst16|lpm_counter:lpm_counter_component" CBX_FILE_NAME="cntr_rlh.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ALU:inst4|lpm_add_sub4:inst6|lpm_add_sub:lpm_add_sub_component" CBX_FILE_NAME="add_sub_91k.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant17:inst95|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_ch6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant3:inst3|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_tf6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|POH:inst6|lpm_decode0:inst5|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_8bf.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ROM:inst1|lpm_decode7:inst4|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_8bf.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|STACK:inst2|lpm_counter5:inst27|lpm_counter:lpm_counter_component" CBX_FILE_NAME="cntr_5dg.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ALU:inst4|lpm_add_sub3:inst|lpm_add_sub:lpm_add_sub_component" CBX_FILE_NAME="add_sub_flh.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ALU:inst4|lpm_compare3:inst9|lpm_compare:lpm_compare_component" CBX_FILE_NAME="cmpr_nlg.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant12:inst22|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_7g6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant6:inst27|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_qf6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|RAM:inst|lpm_decode1:inst2|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_8bf.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ALU:inst4|lpm_compare4:inst27|lpm_compare:lpm_compare_component" CBX_FILE_NAME="cmpr_i8j.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant16:inst72|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_jh6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant8:inst8|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_3e6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ALU:inst4|lpm_compare1:inst23|lpm_compare:lpm_compare_component" CBX_FILE_NAME="cmpr_i8j.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant13:inst23|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_8g6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant1:inst|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_3g6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant5:inst31|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_vf6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_decode6:inst14|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_e9f.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|RAM:inst|lpm_ram_dq0:inst1|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_nkc1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant4:inst6|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_6g6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_decode8:inst13|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_d9f.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|POH:inst6|lpm_decode3:inst6|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_5bf.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|ALU:inst4|lpm_mult1:inst5|lpm_mult:lpm_mult_component|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[0]" CBX_FILE_NAME="add_sub_7bi.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|HEAD:inst8|lpm_constant14:inst24|lpm_constant:lpm_constant_component" CBX_FILE_NAME="lpm_constant_1g6.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|commands|STACK:inst2|lpm_decode13:inst38|lpm_decode:lpm_decode_component" CBX_FILE_NAME="decode_e9f.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

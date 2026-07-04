@@ -1,0 +1,7 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="SIFO2lab">
+		<CBX_INST_ENTRY INSTANCE_NAME="|SIFO2lab|Block1:inst|LPM_CONSTANT:inst12" CBX_FILE_NAME="lpm_constant_t64.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|SIFO2lab|Block2:inst11|LPM_CONSTANT:inst19" CBX_FILE_NAME="lpm_constant_t64.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

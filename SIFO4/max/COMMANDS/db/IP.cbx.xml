@@ -1,0 +1,7 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="IP">
+		<CBX_INST_ENTRY INSTANCE_NAME="|IP|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component" CBX_FILE_NAME="add_sub_bqh.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|IP|lpm_mux1:inst4|lpm_mux:lpm_mux_component" CBX_FILE_NAME="mux_7pc.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

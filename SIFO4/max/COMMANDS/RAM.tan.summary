@@ -1,0 +1,66 @@
+--------------------------------------------------------------------------------------
+Timing Analyzer Summary
+--------------------------------------------------------------------------------------
+
+Type           : Worst-case tsu
+Slack          : N/A
+Required Time  : None
+Actual Time    : 5.295 ns
+From           : control[3]
+To             : lpm_ram_dq0:inst|altsyncram:altsyncram_component|altsyncram_l0c1:auto_generated|ram_block1a2~porta_datain_reg0
+From Clock     : --
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Worst-case tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 6.462 ns
+From           : lpm_ram_dq0:inst|altsyncram:altsyncram_component|altsyncram_l0c1:auto_generated|q_a[2]
+To             : data[2]
+From Clock     : clk
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case tpd
+Slack          : N/A
+Required Time  : None
+Actual Time    : 10.079 ns
+From           : control[4]
+To             : data[5]
+From Clock     : --
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case th
+Slack          : N/A
+Required Time  : None
+Actual Time    : -2.338 ns
+From           : address[4]
+To             : lpm_ram_dq0:inst|altsyncram:altsyncram_component|altsyncram_l0c1:auto_generated|ram_block1a2~porta_address_reg4
+From Clock     : --
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Clock Setup: 'clk'
+Slack          : N/A
+Required Time  : None
+Actual Time    : Restricted to 500.00 MHz ( period = 2.000 ns )
+From           : lpm_ram_dq0:inst|altsyncram:altsyncram_component|altsyncram_l0c1:auto_generated|ram_block1a0~porta_datain_reg1
+To             : lpm_ram_dq0:inst|altsyncram:altsyncram_component|altsyncram_l0c1:auto_generated|ram_block1a1~porta_memory_reg0
+From Clock     : clk
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Total number of failed paths
+Slack          : 
+Required Time  : 
+Actual Time    : 
+From           : 
+To             : 
+From Clock     : 
+To Clock       : 
+Failed Paths   : 0
+
+--------------------------------------------------------------------------------------
+

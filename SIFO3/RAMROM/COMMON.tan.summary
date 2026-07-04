@@ -1,0 +1,106 @@
+--------------------------------------------------------------------------------------
+Timing Analyzer Summary
+--------------------------------------------------------------------------------------
+
+Type           : Worst-case tsu
+Slack          : N/A
+Required Time  : None
+Actual Time    : 6.026 ns
+From           : rom_ram
+To             : ram:inst2|lpm_ram_dq2:inst|altsyncram:altsyncram_component|altsyncram_r9a1:auto_generated|ram_block1a0~porta_datain_reg1
+From Clock     : --
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Worst-case tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 11.403 ns
+From           : buffer:inst4|lpm_dff0:inst|lpm_ff:lpm_ff_component|altshift_taps:dffs_rtl_0|shift_taps_h1m:auto_generated|altsyncram_q781:altsyncram2|ram_block3a3
+To             : data[4]
+From Clock     : rom_ram
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case tpd
+Slack          : N/A
+Required Time  : None
+Actual Time    : 12.689 ns
+From           : rom_ram
+To             : data[4]
+From Clock     : --
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case th
+Slack          : N/A
+Required Time  : None
+Actual Time    : 2.437 ns
+From           : read
+To             : buffer:inst4|lpm_dff0:inst|lpm_ff:lpm_ff_component|altshift_taps:dffs_rtl_0|shift_taps_h1m:auto_generated|altsyncram_q781:altsyncram2|ram_block3a0~porta_datain_reg3
+From Clock     : --
+To Clock       : rom_ram
+Failed Paths   : 0
+
+Type           : Clock Setup: 'clk'
+Slack          : N/A
+Required Time  : None
+Actual Time    : 110.30 MHz ( period = 9.066 ns )
+From           : rom:inst|lpm_rom2:inst|altsyncram:altsyncram_component|altsyncram_6751:auto_generated|ram_block1a0~porta_address_reg7
+To             : rom:inst|lpm_rom2:inst|altsyncram:altsyncram_component|altsyncram_6751:auto_generated|q_a[7]
+From Clock     : clk
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Clock Setup: 'read'
+Slack          : N/A
+Required Time  : None
+Actual Time    : Restricted to 500.00 MHz ( period = 2.000 ns )
+From           : buffer:inst4|lpm_dff0:inst|lpm_ff:lpm_ff_component|altshift_taps:dffs_rtl_0|shift_taps_h1m:auto_generated|cntr_plf:cntr1|safe_q[0]
+To             : buffer:inst4|lpm_dff0:inst|lpm_ff:lpm_ff_component|altshift_taps:dffs_rtl_0|shift_taps_h1m:auto_generated|cntr_plf:cntr1|safe_q[2]
+From Clock     : read
+To Clock       : read
+Failed Paths   : 0
+
+Type           : Clock Setup: 'rom_ram'
+Slack          : N/A
+Required Time  : None
+Actual Time    : Restricted to 500.00 MHz ( period = 2.000 ns )
+From           : buffer:inst4|lpm_dff0:inst|lpm_ff:lpm_ff_component|altshift_taps:dffs_rtl_0|shift_taps_h1m:auto_generated|cntr_plf:cntr1|safe_q[0]
+To             : buffer:inst4|lpm_dff0:inst|lpm_ff:lpm_ff_component|altshift_taps:dffs_rtl_0|shift_taps_h1m:auto_generated|cntr_plf:cntr1|safe_q[2]
+From Clock     : rom_ram
+To Clock       : rom_ram
+Failed Paths   : 0
+
+Type           : Clock Setup: 'write'
+Slack          : N/A
+Required Time  : None
+Actual Time    : Restricted to 500.00 MHz ( period = 2.000 ns )
+From           : buffer:inst4|lpm_dff0:inst|lpm_ff:lpm_ff_component|altshift_taps:dffs_rtl_0|shift_taps_h1m:auto_generated|cntr_plf:cntr1|safe_q[0]
+To             : buffer:inst4|lpm_dff0:inst|lpm_ff:lpm_ff_component|altshift_taps:dffs_rtl_0|shift_taps_h1m:auto_generated|cntr_plf:cntr1|safe_q[2]
+From Clock     : write
+To Clock       : write
+Failed Paths   : 0
+
+Type           : Clock Hold: 'clk'
+Slack          : Not operational: Clock Skew > Data Delay
+Required Time  : None
+Actual Time    : N/A
+From           : rom:inst|inst8
+To             : buffer:inst4|lpm_dff0:inst|lpm_ff:lpm_ff_component|altshift_taps:dffs_rtl_0|shift_taps_h1m:auto_generated|altsyncram_q781:altsyncram2|ram_block3a0~porta_datain_reg0
+From Clock     : clk
+To Clock       : clk
+Failed Paths   : 32
+
+Type           : Total number of failed paths
+Slack          : 
+Required Time  : 
+Actual Time    : 
+From           : 
+To             : 
+From Clock     : 
+To Clock       : 
+Failed Paths   : 32
+
+--------------------------------------------------------------------------------------
+

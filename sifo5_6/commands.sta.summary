@@ -1,0 +1,85 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow Model Setup 'HEAD:inst8|lpm_counter4:inst16|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[0]'
+Slack : -11.016
+TNS   : -1244.763
+
+Type  : Slow Model Setup 'clk'
+Slack : -8.795
+TNS   : -1165.584
+
+Type  : Slow Model Hold 'HEAD:inst8|lpm_counter4:inst16|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[0]'
+Slack : -6.757
+TNS   : -952.153
+
+Type  : Slow Model Hold 'clk'
+Slack : -5.213
+TNS   : -321.693
+
+Type  : Slow Model Recovery 'clk'
+Slack : -7.501
+TNS   : -30.004
+
+Type  : Slow Model Recovery 'HEAD:inst8|lpm_counter4:inst16|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[0]'
+Slack : -7.061
+TNS   : -28.244
+
+Type  : Slow Model Removal 'HEAD:inst8|lpm_counter4:inst16|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[0]'
+Slack : -0.418
+TNS   : -1.672
+
+Type  : Slow Model Removal 'clk'
+Slack : 2.867
+TNS   : 0.000
+
+Type  : Slow Model Minimum Pulse Width 'HEAD:inst8|lpm_counter4:inst16|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[0]'
+Slack : -3.663
+TNS   : -3954.652
+
+Type  : Slow Model Minimum Pulse Width 'clk'
+Slack : -1.000
+TNS   : -65.706
+
+Type  : Fast Model Setup 'HEAD:inst8|lpm_counter4:inst16|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[0]'
+Slack : -6.200
+TNS   : -647.404
+
+Type  : Fast Model Setup 'clk'
+Slack : -4.774
+TNS   : -573.293
+
+Type  : Fast Model Hold 'HEAD:inst8|lpm_counter4:inst16|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[0]'
+Slack : -3.873
+TNS   : -544.009
+
+Type  : Fast Model Hold 'clk'
+Slack : -3.068
+TNS   : -228.583
+
+Type  : Fast Model Recovery 'HEAD:inst8|lpm_counter4:inst16|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[0]'
+Slack : -3.893
+TNS   : -15.572
+
+Type  : Fast Model Recovery 'clk'
+Slack : -3.792
+TNS   : -15.168
+
+Type  : Fast Model Removal 'HEAD:inst8|lpm_counter4:inst16|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[0]'
+Slack : -0.060
+TNS   : -0.240
+
+Type  : Fast Model Removal 'clk'
+Slack : 1.539
+TNS   : 0.000
+
+Type  : Fast Model Minimum Pulse Width 'HEAD:inst8|lpm_counter4:inst16|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[0]'
+Slack : -2.185
+TNS   : -1932.468
+
+Type  : Fast Model Minimum Pulse Width 'clk'
+Slack : -1.000
+TNS   : -71.682
+
+------------------------------------------------------------

@@ -1,0 +1,874 @@
+Classic Timing Analyzer report for GPR
+Mon Oct 13 12:50:04 2025
+Quartus II Version 9.1 Build 222 10/21/2009 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Timing Analyzer Settings
+  4. Clock Settings Summary
+  5. Parallel Compilation
+  6. tsu
+  7. tco
+  8. tpd
+  9. th
+ 10. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                                                                                                                                                       ;
++------------------------------+-------+---------------+-------------+------------------------------------------------+------------------------------------------------+------------+------------+--------------+
+; Type                         ; Slack ; Required Time ; Actual Time ; From                                           ; To                                             ; From Clock ; To Clock   ; Failed Paths ;
++------------------------------+-------+---------------+-------------+------------------------------------------------+------------------------------------------------+------------+------------+--------------+
+; Worst-case tsu               ; N/A   ; None          ; 2.292 ns    ; data[5]                                        ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; --         ; address[0] ; 0            ;
+; Worst-case tco               ; N/A   ; None          ; 11.412 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5] ; data[5]                                        ; control[4] ; --         ; 0            ;
+; Worst-case tpd               ; N/A   ; None          ; 10.592 ns   ; control[4]                                     ; data[5]                                        ; --         ; --         ; 0            ;
+; Worst-case th                ; N/A   ; None          ; 1.170 ns    ; data[1]                                        ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; --         ; control[4] ; 0            ;
+; Total number of failed paths ;       ;               ;             ;                                                ;                                                ;            ;            ; 0            ;
++------------------------------+-------+---------------+-------------+------------------------------------------------+------------------------------------------------+------------+------------+--------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Settings                                                                                                                            ;
++------------------------------------------------------------------------------------------------------+--------------------+------+----+-------------+
+; Option                                                                                               ; Setting            ; From ; To ; Entity Name ;
++------------------------------------------------------------------------------------------------------+--------------------+------+----+-------------+
+; Device Name                                                                                          ; EP2S15F484C3       ;      ;    ;             ;
+; Timing Models                                                                                        ; Final              ;      ;    ;             ;
+; Default hold multicycle                                                                              ; Same as Multicycle ;      ;    ;             ;
+; Cut paths between unrelated clock domains                                                            ; On                 ;      ;    ;             ;
+; Cut off read during write signal paths                                                               ; On                 ;      ;    ;             ;
+; Cut off feedback from I/O pins                                                                       ; On                 ;      ;    ;             ;
+; Report Combined Fast/Slow Timing                                                                     ; Off                ;      ;    ;             ;
+; Ignore Clock Settings                                                                                ; Off                ;      ;    ;             ;
+; Analyze latches as synchronous elements                                                              ; On                 ;      ;    ;             ;
+; Enable Recovery/Removal analysis                                                                     ; Off                ;      ;    ;             ;
+; Enable Clock Latency                                                                                 ; Off                ;      ;    ;             ;
+; Use TimeQuest Timing Analyzer                                                                        ; Off                ;      ;    ;             ;
+; Number of source nodes to report per destination node                                                ; 10                 ;      ;    ;             ;
+; Number of destination nodes to report                                                                ; 10                 ;      ;    ;             ;
+; Number of paths to report                                                                            ; 200                ;      ;    ;             ;
+; Report Minimum Timing Checks                                                                         ; Off                ;      ;    ;             ;
+; Use Fast Timing Models                                                                               ; Off                ;      ;    ;             ;
+; Report IO Paths Separately                                                                           ; Off                ;      ;    ;             ;
+; Perform Multicorner Analysis                                                                         ; On                 ;      ;    ;             ;
+; Reports the worst-case path for each clock domain and analysis                                       ; Off                ;      ;    ;             ;
+; Reports worst-case timing paths for each clock domain and analysis                                   ; Off                ;      ;    ;             ;
+; Specifies the maximum number of worst-case timing paths to report for each clock domain and analysis ; 100                ;      ;    ;             ;
+; Removes common clock path pessimism (CCPP) during slack computation                                  ; Off                ;      ;    ;             ;
+; Output I/O Timing Endpoint                                                                           ; Near End           ;      ;    ;             ;
++------------------------------------------------------------------------------------------------------+--------------------+------+----+-------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Settings Summary                                                                                                                                                             ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+; Clock Node Name ; Clock Setting Name ; Type     ; Fmax Requirement ; Early Latency ; Late Latency ; Based on ; Multiply Base Fmax by ; Divide Base Fmax by ; Offset ; Phase offset ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+; control[3]      ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
+; control[0]      ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
+; control[1]      ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
+; control[4]      ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
+; control[2]      ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
+; clk             ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
+; address[0]      ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
+; address[1]      ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 10     ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; tsu                                                                                                                                                                                   ;
++-----------------------------------------+-----------------------------------------------------+------------+------------+------------------------------------------------+------------+
+; Slack                                   ; Required tsu                                        ; Actual tsu ; From       ; To                                             ; To Clock   ;
++-----------------------------------------+-----------------------------------------------------+------------+------------+------------------------------------------------+------------+
+; N/A                                     ; None                                                ; 2.292 ns   ; data[5]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 2.146 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 2.089 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 2.063 ns   ; data[5]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[3] ;
+; N/A                                     ; None                                                ; 2.025 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; address[0] ;
+; N/A                                     ; None                                                ; 1.970 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; address[0] ;
+; N/A                                     ; None                                                ; 1.960 ns   ; data[5]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; address[1] ;
+; N/A                                     ; None                                                ; 1.953 ns   ; data[5]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[0] ;
+; N/A                                     ; None                                                ; 1.949 ns   ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 1.937 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; address[0] ;
+; N/A                                     ; None                                                ; 1.926 ns   ; data[5]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 1.917 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[3] ;
+; N/A                                     ; None                                                ; 1.915 ns   ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 1.881 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[3] ;
+; N/A                                     ; None                                                ; 1.879 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; address[0] ;
+; N/A                                     ; None                                                ; 1.869 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; address[1] ;
+; N/A                                     ; None                                                ; 1.863 ns   ; data[5]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[1] ;
+; N/A                                     ; None                                                ; 1.861 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; address[0] ;
+; N/A                                     ; None                                                ; 1.860 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[3] ;
+; N/A                                     ; None                                                ; 1.849 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; address[0] ;
+; N/A                                     ; None                                                ; 1.826 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; control[3] ;
+; N/A                                     ; None                                                ; 1.823 ns   ; data[5]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[2] ;
+; N/A                                     ; None                                                ; 1.820 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; address[0] ;
+; N/A                                     ; None                                                ; 1.814 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; address[1] ;
+; N/A                                     ; None                                                ; 1.814 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; address[1] ;
+; N/A                                     ; None                                                ; 1.807 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[0] ;
+; N/A                                     ; None                                                ; 1.806 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; address[0] ;
+; N/A                                     ; None                                                ; 1.802 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; address[0] ;
+; N/A                                     ; None                                                ; 1.791 ns   ; data[5]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; clk        ;
+; N/A                                     ; None                                                ; 1.782 ns   ; data[5]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[3] ;
+; N/A                                     ; None                                                ; 1.780 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 1.771 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[0] ;
+; N/A                                     ; None                                                ; 1.770 ns   ; data[5]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; address[1] ;
+; N/A                                     ; None                                                ; 1.764 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; address[0] ;
+; N/A                                     ; None                                                ; 1.757 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; address[1] ;
+; N/A                                     ; None                                                ; 1.750 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[0] ;
+; N/A                                     ; None                                                ; 1.740 ns   ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; address[0] ;
+; N/A                                     ; None                                                ; 1.736 ns   ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 1.723 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 1.720 ns   ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[3] ;
+; N/A                                     ; None                                                ; 1.717 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[1] ;
+; N/A                                     ; None                                                ; 1.717 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[3] ;
+; N/A                                     ; None                                                ; 1.716 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; control[0] ;
+; N/A                                     ; None                                                ; 1.708 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[3] ;
+; N/A                                     ; None                                                ; 1.706 ns   ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; address[0] ;
+; N/A                                     ; None                                                ; 1.705 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; control[3] ;
+; N/A                                     ; None                                                ; 1.705 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; address[1] ;
+; N/A                                     ; None                                                ; 1.693 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; address[1] ;
+; N/A                                     ; None                                                ; 1.686 ns   ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[3] ;
+; N/A                                     ; None                                                ; 1.682 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; address[0] ;
+; N/A                                     ; None                                                ; 1.681 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[1] ;
+; N/A                                     ; None                                                ; 1.677 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[2] ;
+; N/A                                     ; None                                                ; 1.676 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[3] ;
+; N/A                                     ; None                                                ; 1.672 ns   ; data[5]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[0] ;
+; N/A                                     ; None                                                ; 1.664 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; address[1] ;
+; N/A                                     ; None                                                ; 1.662 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; control[3] ;
+; N/A                                     ; None                                                ; 1.660 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[1] ;
+; N/A                                     ; None                                                ; 1.658 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; control[3] ;
+; N/A                                     ; None                                                ; 1.650 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[3] ;
+; N/A                                     ; None                                                ; 1.650 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; address[1] ;
+; N/A                                     ; None                                                ; 1.650 ns   ; control[4] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; address[0] ;
+; N/A                                     ; None                                                ; 1.646 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; address[1] ;
+; N/A                                     ; None                                                ; 1.645 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; clk        ;
+; N/A                                     ; None                                                ; 1.644 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; address[0] ;
+; N/A                                     ; None                                                ; 1.641 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[2] ;
+; N/A                                     ; None                                                ; 1.641 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; address[0] ;
+; N/A                                     ; None                                                ; 1.636 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[3] ;
+; N/A                                     ; None                                                ; 1.626 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; control[1] ;
+; N/A                                     ; None                                                ; 1.624 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; address[1] ;
+; N/A                                     ; None                                                ; 1.620 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[2] ;
+; N/A                                     ; None                                                ; 1.620 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; control[3] ;
+; N/A                                     ; None                                                ; 1.617 ns   ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; address[1] ;
+; N/A                                     ; None                                                ; 1.610 ns   ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[0] ;
+; N/A                                     ; None                                                ; 1.609 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; clk        ;
+; N/A                                     ; None                                                ; 1.608 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; address[1] ;
+; N/A                                     ; None                                                ; 1.607 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[0] ;
+; N/A                                     ; None                                                ; 1.605 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; address[1] ;
+; N/A                                     ; None                                                ; 1.600 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; address[0] ;
+; N/A                                     ; None                                                ; 1.598 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[0] ;
+; N/A                                     ; None                                                ; 1.596 ns   ; control[4] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; address[0] ;
+; N/A                                     ; None                                                ; 1.595 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; control[0] ;
+; N/A                                     ; None                                                ; 1.588 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; clk        ;
+; N/A                                     ; None                                                ; 1.586 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; control[2] ;
+; N/A                                     ; None                                                ; 1.583 ns   ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; address[1] ;
+; N/A                                     ; None                                                ; 1.583 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 1.582 ns   ; data[5]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[1] ;
+; N/A                                     ; None                                                ; 1.579 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[3] ;
+; N/A                                     ; None                                                ; 1.576 ns   ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[0] ;
+; N/A                                     ; None                                                ; 1.567 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; address[1] ;
+; N/A                                     ; None                                                ; 1.566 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[0] ;
+; N/A                                     ; None                                                ; 1.554 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; clk        ;
+; N/A                                     ; None                                                ; 1.552 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; control[0] ;
+; N/A                                     ; None                                                ; 1.549 ns   ; control[1] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 1.548 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; control[0] ;
+; N/A                                     ; None                                                ; 1.547 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; address[1] ;
+; N/A                                     ; None                                                ; 1.542 ns   ; data[5]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[2] ;
+; N/A                                     ; None                                                ; 1.540 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[0] ;
+; N/A                                     ; None                                                ; 1.538 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; control[3] ;
+; N/A                                     ; None                                                ; 1.527 ns   ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; address[0] ;
+; N/A                                     ; None                                                ; 1.526 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[0] ;
+; N/A                                     ; None                                                ; 1.526 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; address[1] ;
+; N/A                                     ; None                                                ; 1.520 ns   ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[1] ;
+; N/A                                     ; None                                                ; 1.517 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[1] ;
+; N/A                                     ; None                                                ; 1.511 ns   ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[3] ;
+; N/A                                     ; None                                                ; 1.510 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; control[0] ;
+; N/A                                     ; None                                                ; 1.510 ns   ; data[5]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; clk        ;
+; N/A                                     ; None                                                ; 1.509 ns   ; control[4] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; control[3] ;
+; N/A                                     ; None                                                ; 1.508 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[1] ;
+; N/A                                     ; None                                                ; 1.507 ns   ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[3] ;
+; N/A                                     ; None                                                ; 1.505 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; control[1] ;
+; N/A                                     ; None                                                ; 1.500 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; control[3] ;
+; N/A                                     ; None                                                ; 1.497 ns   ; control[4] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; address[1] ;
+; N/A                                     ; None                                                ; 1.497 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; control[3] ;
+; N/A                                     ; None                                                ; 1.488 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; address[1] ;
+; N/A                                     ; None                                                ; 1.486 ns   ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[1] ;
+; N/A                                     ; None                                                ; 1.486 ns   ; control[0] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; address[0] ;
+; N/A                                     ; None                                                ; 1.485 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; address[1] ;
+; N/A                                     ; None                                                ; 1.480 ns   ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[2] ;
+; N/A                                     ; None                                                ; 1.477 ns   ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[3] ;
+; N/A                                     ; None                                                ; 1.477 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[2] ;
+; N/A                                     ; None                                                ; 1.476 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[1] ;
+; N/A                                     ; None                                                ; 1.469 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[0] ;
+; N/A                                     ; None                                                ; 1.468 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[2] ;
+; N/A                                     ; None                                                ; 1.465 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; control[2] ;
+; N/A                                     ; None                                                ; 1.462 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; control[1] ;
+; N/A                                     ; None                                                ; 1.458 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; control[1] ;
+; N/A                                     ; None                                                ; 1.456 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; control[3] ;
+; N/A                                     ; None                                                ; 1.455 ns   ; control[2] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; address[0] ;
+; N/A                                     ; None                                                ; 1.455 ns   ; control[4] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; control[3] ;
+; N/A                                     ; None                                                ; 1.450 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[1] ;
+; N/A                                     ; None                                                ; 1.448 ns   ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; clk        ;
+; N/A                                     ; None                                                ; 1.446 ns   ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[2] ;
+; N/A                                     ; None                                                ; 1.445 ns   ; control[1] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; address[0] ;
+; N/A                                     ; None                                                ; 1.445 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; clk        ;
+; N/A                                     ; None                                                ; 1.445 ns   ; control[3] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; address[0] ;
+; N/A                                     ; None                                                ; 1.444 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; address[1] ;
+; N/A                                     ; None                                                ; 1.443 ns   ; control[4] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; address[1] ;
+; N/A                                     ; None                                                ; 1.439 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[3] ;
+; N/A                                     ; None                                                ; 1.436 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[1] ;
+; N/A                                     ; None                                                ; 1.436 ns   ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; clk        ;
+; N/A                                     ; None                                                ; 1.436 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[2] ;
+; N/A                                     ; None                                                ; 1.433 ns   ; control[4] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[2] ; address[0] ;
+; N/A                                     ; None                                                ; 1.433 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; clk        ;
+; N/A                                     ; None                                                ; 1.430 ns   ; data[5]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[4] ;
+; N/A                                     ; None                                                ; 1.428 ns   ; control[0] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; address[0] ;
+; N/A                                     ; None                                                ; 1.428 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; control[0] ;
+; N/A                                     ; None                                                ; 1.427 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; address[1] ;
+; N/A                                     ; None                                                ; 1.422 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; control[2] ;
+; N/A                                     ; None                                                ; 1.420 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; control[1] ;
+; N/A                                     ; None                                                ; 1.418 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; control[2] ;
+; N/A                                     ; None                                                ; 1.414 ns   ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; clk        ;
+; N/A                                     ; None                                                ; 1.410 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[2] ;
+; N/A                                     ; None                                                ; 1.408 ns   ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; address[1] ;
+; N/A                                     ; None                                                ; 1.405 ns   ; control[1] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[3] ;
+; N/A                                     ; None                                                ; 1.404 ns   ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; address[1] ;
+; N/A                                     ; None                                                ; 1.404 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; clk        ;
+; N/A                                     ; None                                                ; 1.401 ns   ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[0] ;
+; N/A                                     ; None                                                ; 1.399 ns   ; control[2] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; address[0] ;
+; N/A                                     ; None                                                ; 1.399 ns   ; control[4] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; control[0] ;
+; N/A                                     ; None                                                ; 1.397 ns   ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[0] ;
+; N/A                                     ; None                                                ; 1.396 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[2] ;
+; N/A                                     ; None                                                ; 1.393 ns   ; control[1] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; address[1] ;
+; N/A                                     ; None                                                ; 1.390 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; clk        ;
+; N/A                                     ; None                                                ; 1.390 ns   ; control[3] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; address[0] ;
+; N/A                                     ; None                                                ; 1.390 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; control[0] ;
+; N/A                                     ; None                                                ; 1.389 ns   ; control[1] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; address[0] ;
+; N/A                                     ; None                                                ; 1.387 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; control[0] ;
+; N/A                                     ; None                                                ; 1.386 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; clk        ;
+; N/A                                     ; None                                                ; 1.380 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; control[2] ;
+; N/A                                     ; None                                                ; 1.379 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[1] ;
+; N/A                                     ; None                                                ; 1.378 ns   ; control[4] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; clk        ;
+; N/A                                     ; None                                                ; 1.374 ns   ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; address[1] ;
+; N/A                                     ; None                                                ; 1.370 ns   ; control[2] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 1.367 ns   ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[0] ;
+; N/A                                     ; None                                                ; 1.364 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; clk        ;
+; N/A                                     ; None                                                ; 1.358 ns   ; data[5]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5] ; address[0] ;
+; N/A                                     ; None                                                ; 1.348 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; clk        ;
+; N/A                                     ; None                                                ; 1.346 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; control[0] ;
+; N/A                                     ; None                                                ; 1.345 ns   ; control[4] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; control[0] ;
+; N/A                                     ; None                                                ; 1.345 ns   ; control[0] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; control[3] ;
+; N/A                                     ; None                                                ; 1.339 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[2] ;
+; N/A                                     ; None                                                ; 1.338 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; control[1] ;
+; N/A                                     ; None                                                ; 1.333 ns   ; control[0] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; address[1] ;
+; N/A                                     ; None                                                ; 1.329 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[0] ;
+; N/A                                     ; None                                                ; 1.311 ns   ; control[2] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[3] ;
+; N/A                                     ; None                                                ; 1.311 ns   ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[1] ;
+; N/A                                     ; None                                                ; 1.309 ns   ; control[4] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; control[1] ;
+; N/A                                     ; None                                                ; 1.307 ns   ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; control[1] ;
+; N/A                                     ; None                                                ; 1.307 ns   ; control[4] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; clk        ;
+; N/A                                     ; None                                                ; 1.307 ns   ; data[3]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; address[0] ;
+; N/A                                     ; None                                                ; 1.304 ns   ; control[3] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; control[3] ;
+; N/A                                     ; None                                                ; 1.301 ns   ; control[1] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; control[3] ;
+; N/A                                     ; None                                                ; 1.301 ns   ; data[2]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; address[0] ;
+; N/A                                     ; None                                                ; 1.300 ns   ; control[3] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; control[1] ;
+; N/A                                     ; None                                                ; 1.299 ns   ; control[2] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; address[1] ;
+; N/A                                     ; None                                                ; 1.298 ns   ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; control[3] ;
+; N/A                                     ; None                                                ; 1.298 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; control[2] ;
+; N/A                                     ; None                                                ; 1.297 ns   ; control[0] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; control[1] ;
+; N/A                                     ; None                                                ; 1.295 ns   ; control[1] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; control[0] ;
+; N/A                                     ; None                                                ; 1.292 ns   ; control[4] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[2] ; control[3] ;
+; Timing analysis restricted to 200 rows. ; To change the limit use Settings (Assignments menu) ;            ;            ;                                                ;            ;
++-----------------------------------------+-----------------------------------------------------+------------+------------+------------------------------------------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; tco                                                                                                       ;
++-------+--------------+------------+------------------------------------------------+---------+------------+
+; Slack ; Required tco ; Actual tco ; From                                           ; To      ; From Clock ;
++-------+--------------+------------+------------------------------------------------+---------+------------+
+; N/A   ; None         ; 11.412 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[4] ;
+; N/A   ; None         ; 11.051 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; clk        ;
+; N/A   ; None         ; 11.019 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[2] ;
+; N/A   ; None         ; 10.979 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[1] ;
+; N/A   ; None         ; 10.968 ns  ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[4] ;
+; N/A   ; None         ; 10.889 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[0] ;
+; N/A   ; None         ; 10.845 ns  ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[4] ;
+; N/A   ; None         ; 10.834 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[4] ;
+; N/A   ; None         ; 10.801 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[4] ;
+; N/A   ; None         ; 10.793 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; address[1] ;
+; N/A   ; None         ; 10.779 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[3] ;
+; N/A   ; None         ; 10.709 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[4] ;
+; N/A   ; None         ; 10.630 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; address[0] ;
+; N/A   ; None         ; 10.607 ns  ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; clk        ;
+; N/A   ; None         ; 10.575 ns  ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[2] ;
+; N/A   ; None         ; 10.535 ns  ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[1] ;
+; N/A   ; None         ; 10.484 ns  ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; clk        ;
+; N/A   ; None         ; 10.473 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; clk        ;
+; N/A   ; None         ; 10.452 ns  ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[2] ;
+; N/A   ; None         ; 10.445 ns  ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[0] ;
+; N/A   ; None         ; 10.444 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[4] ;
+; N/A   ; None         ; 10.441 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[2] ;
+; N/A   ; None         ; 10.440 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; clk        ;
+; N/A   ; None         ; 10.412 ns  ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[1] ;
+; N/A   ; None         ; 10.408 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[2] ;
+; N/A   ; None         ; 10.401 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[1] ;
+; N/A   ; None         ; 10.382 ns  ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[4] ;
+; N/A   ; None         ; 10.368 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[1] ;
+; N/A   ; None         ; 10.348 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; clk        ;
+; N/A   ; None         ; 10.347 ns  ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; address[1] ;
+; N/A   ; None         ; 10.335 ns  ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[3] ;
+; N/A   ; None         ; 10.322 ns  ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[0] ;
+; N/A   ; None         ; 10.316 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[2] ;
+; N/A   ; None         ; 10.311 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[0] ;
+; N/A   ; None         ; 10.299 ns  ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[4] ;
+; N/A   ; None         ; 10.278 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[0] ;
+; N/A   ; None         ; 10.276 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[1] ;
+; N/A   ; None         ; 10.242 ns  ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[4] ;
+; N/A   ; None         ; 10.224 ns  ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; address[1] ;
+; N/A   ; None         ; 10.215 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; address[1] ;
+; N/A   ; None         ; 10.212 ns  ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[3] ;
+; N/A   ; None         ; 10.201 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[3] ;
+; N/A   ; None         ; 10.196 ns  ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[4] ;
+; N/A   ; None         ; 10.194 ns  ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; address[0] ;
+; N/A   ; None         ; 10.186 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[0] ;
+; N/A   ; None         ; 10.182 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; address[1] ;
+; N/A   ; None         ; 10.168 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[3] ;
+; N/A   ; None         ; 10.165 ns  ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[4] ;
+; N/A   ; None         ; 10.090 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; address[1] ;
+; N/A   ; None         ; 10.083 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; clk        ;
+; N/A   ; None         ; 10.076 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[3] ;
+; N/A   ; None         ; 10.072 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[4] ;
+; N/A   ; None         ; 10.068 ns  ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; address[0] ;
+; N/A   ; None         ; 10.052 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; address[0] ;
+; N/A   ; None         ; 10.051 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[2] ;
+; N/A   ; None         ; 10.021 ns  ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; clk        ;
+; N/A   ; None         ; 10.019 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; address[0] ;
+; N/A   ; None         ; 10.011 ns  ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[1] ;
+; N/A   ; None         ; 9.989 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[2] ;
+; N/A   ; None         ; 9.949 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[1] ;
+; N/A   ; None         ; 9.938 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; clk        ;
+; N/A   ; None         ; 9.927 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; address[0] ;
+; N/A   ; None         ; 9.921 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[0] ;
+; N/A   ; None         ; 9.906 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[2] ;
+; N/A   ; None         ; 9.881 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; clk        ;
+; N/A   ; None         ; 9.866 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[1] ;
+; N/A   ; None         ; 9.859 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[0] ;
+; N/A   ; None         ; 9.852 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; address[1] ;
+; N/A   ; None         ; 9.849 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[2] ;
+; N/A   ; None         ; 9.838 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[4] ;
+; N/A   ; None         ; 9.835 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; clk        ;
+; N/A   ; None         ; 9.825 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; address[1] ;
+; N/A   ; None         ; 9.811 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[3] ;
+; N/A   ; None         ; 9.809 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[1] ;
+; N/A   ; None         ; 9.804 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; clk        ;
+; N/A   ; None         ; 9.803 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[2] ;
+; N/A   ; None         ; 9.776 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[0] ;
+; N/A   ; None         ; 9.772 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[2] ;
+; N/A   ; None         ; 9.769 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; address[1] ;
+; N/A   ; None         ; 9.763 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[1] ;
+; N/A   ; None         ; 9.749 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[3] ;
+; N/A   ; None         ; 9.732 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[1] ;
+; N/A   ; None         ; 9.719 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[0] ;
+; N/A   ; None         ; 9.711 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; clk        ;
+; N/A   ; None         ; 9.702 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[4] ;
+; N/A   ; None         ; 9.682 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[4] ;
+; N/A   ; None         ; 9.679 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[2] ;
+; N/A   ; None         ; 9.673 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[0] ;
+; N/A   ; None         ; 9.666 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[3] ;
+; N/A   ; None         ; 9.666 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; address[1] ;
+; N/A   ; None         ; 9.662 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; address[0] ;
+; N/A   ; None         ; 9.642 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[0] ;
+; N/A   ; None         ; 9.639 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[1] ;
+; N/A   ; None         ; 9.635 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; address[1] ;
+; N/A   ; None         ; 9.621 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; address[1] ;
+; N/A   ; None         ; 9.609 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[3] ;
+; N/A   ; None         ; 9.584 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[4] ;
+; N/A   ; None         ; 9.563 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; control[3] ;
+; N/A   ; None         ; 9.557 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[4] ;
+; N/A   ; None         ; 9.549 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[0] ;
+; N/A   ; None         ; 9.532 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[3] ;
+; N/A   ; None         ; 9.520 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; address[0] ;
+; N/A   ; None         ; 9.477 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; clk        ;
+; N/A   ; None         ; 9.468 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; address[0] ;
+; N/A   ; None         ; 9.453 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; address[1] ;
+; N/A   ; None         ; 9.445 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[2] ;
+; N/A   ; None         ; 9.439 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[3] ;
+; N/A   ; None         ; 9.437 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; address[0] ;
+; N/A   ; None         ; 9.405 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[1] ;
+; N/A   ; None         ; 9.345 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[4] ;
+; N/A   ; None         ; 9.341 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; clk        ;
+; N/A   ; None         ; 9.334 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5] ; data[5] ; address[0] ;
+; N/A   ; None         ; 9.323 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[4] ;
+; N/A   ; None         ; 9.321 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; clk        ;
+; N/A   ; None         ; 9.315 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[0] ;
+; N/A   ; None         ; 9.309 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[2] ;
+; N/A   ; None         ; 9.303 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; address[0] ;
+; N/A   ; None         ; 9.290 ns   ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; address[0] ;
+; N/A   ; None         ; 9.289 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[2] ;
+; N/A   ; None         ; 9.269 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[1] ;
+; N/A   ; None         ; 9.249 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[1] ;
+; N/A   ; None         ; 9.227 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[4] ;
+; N/A   ; None         ; 9.223 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; clk        ;
+; N/A   ; None         ; 9.217 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; address[1] ;
+; N/A   ; None         ; 9.205 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[3] ;
+; N/A   ; None         ; 9.196 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; clk        ;
+; N/A   ; None         ; 9.191 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[2] ;
+; N/A   ; None         ; 9.179 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[0] ;
+; N/A   ; None         ; 9.164 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[2] ;
+; N/A   ; None         ; 9.159 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[0] ;
+; N/A   ; None         ; 9.151 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[1] ;
+; N/A   ; None         ; 9.124 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[1] ;
+; N/A   ; None         ; 9.081 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; address[1] ;
+; N/A   ; None         ; 9.069 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[3] ;
+; N/A   ; None         ; 9.061 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[0] ;
+; N/A   ; None         ; 9.061 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; address[1] ;
+; N/A   ; None         ; 9.061 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; address[0] ;
+; N/A   ; None         ; 9.049 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[3] ;
+; N/A   ; None         ; 9.034 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[0] ;
+; N/A   ; None         ; 8.984 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; clk        ;
+; N/A   ; None         ; 8.979 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[4] ;
+; N/A   ; None         ; 8.963 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; address[1] ;
+; N/A   ; None         ; 8.962 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; clk        ;
+; N/A   ; None         ; 8.952 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[2] ;
+; N/A   ; None         ; 8.951 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[3] ;
+; N/A   ; None         ; 8.941 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[4] ;
+; N/A   ; None         ; 8.936 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; address[1] ;
+; N/A   ; None         ; 8.931 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[4] ;
+; N/A   ; None         ; 8.930 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[2] ;
+; N/A   ; None         ; 8.928 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; address[0] ;
+; N/A   ; None         ; 8.924 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; control[3] ;
+; N/A   ; None         ; 8.912 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[1] ;
+; N/A   ; None         ; 8.908 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; address[0] ;
+; N/A   ; None         ; 8.890 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[1] ;
+; N/A   ; None         ; 8.866 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; clk        ;
+; N/A   ; None         ; 8.834 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[2] ;
+; N/A   ; None         ; 8.822 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[0] ;
+; N/A   ; None         ; 8.807 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; address[0] ;
+; N/A   ; None         ; 8.800 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[0] ;
+; N/A   ; None         ; 8.794 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[1] ;
+; N/A   ; None         ; 8.783 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[1] ; data[1] ; address[0] ;
+; N/A   ; None         ; 8.724 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; address[1] ;
+; N/A   ; None         ; 8.712 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; control[3] ;
+; N/A   ; None         ; 8.704 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[0] ;
+; N/A   ; None         ; 8.702 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; address[1] ;
+; N/A   ; None         ; 8.697 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; address[1] ;
+; N/A   ; None         ; 8.690 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; control[3] ;
+; N/A   ; None         ; 8.618 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; clk        ;
+; N/A   ; None         ; 8.594 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; control[3] ;
+; N/A   ; None         ; 8.586 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[2] ;
+; N/A   ; None         ; 8.580 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; clk        ;
+; N/A   ; None         ; 8.570 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; clk        ;
+; N/A   ; None         ; 8.568 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[3] ; data[3] ; address[0] ;
+; N/A   ; None         ; 8.548 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[2] ;
+; N/A   ; None         ; 8.546 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[1] ;
+; N/A   ; None         ; 8.546 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[2] ; data[2] ; address[0] ;
+; N/A   ; None         ; 8.538 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[2] ;
+; N/A   ; None         ; 8.508 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[1] ;
+; N/A   ; None         ; 8.498 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[1] ;
+; N/A   ; None         ; 8.456 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[0] ;
+; N/A   ; None         ; 8.449 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; address[1] ;
+; N/A   ; None         ; 8.418 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[0] ;
+; N/A   ; None         ; 8.408 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[0] ;
+; N/A   ; None         ; 8.365 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[4] ; data[4] ; address[0] ;
+; N/A   ; None         ; 8.346 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[3] ;
+; N/A   ; None         ; 8.320 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; address[1] ;
+; N/A   ; None         ; 8.310 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; address[1] ;
+; N/A   ; None         ; 8.308 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[3] ;
+; N/A   ; None         ; 8.298 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; control[3] ;
+; N/A   ; None         ; 8.167 ns   ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; address[0] ;
+; N/A   ; None         ; 8.154 ns   ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; address[0] ;
+; N/A   ; None         ; 8.117 ns   ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; data[0] ; address[0] ;
++-------+--------------+------------+------------------------------------------------+---------+------------+
+
+
++--------------------------------------------------------------------+
+; tpd                                                                ;
++-------+-------------------+-----------------+------------+---------+
+; Slack ; Required P2P Time ; Actual P2P Time ; From       ; To      ;
++-------+-------------------+-----------------+------------+---------+
+; N/A   ; None              ; 10.592 ns       ; control[4] ; data[5] ;
+; N/A   ; None              ; 10.338 ns       ; control[0] ; data[5] ;
+; N/A   ; None              ; 10.071 ns       ; control[2] ; data[5] ;
+; N/A   ; None              ; 9.950 ns        ; control[1] ; data[5] ;
+; N/A   ; None              ; 9.868 ns        ; address[1] ; data[5] ;
+; N/A   ; None              ; 9.837 ns        ; control[3] ; data[5] ;
+; N/A   ; None              ; 9.593 ns        ; control[4] ; data[4] ;
+; N/A   ; None              ; 9.575 ns        ; address[0] ; data[5] ;
+; N/A   ; None              ; 9.344 ns        ; address[0] ; data[3] ;
+; N/A   ; None              ; 9.339 ns        ; control[0] ; data[4] ;
+; N/A   ; None              ; 9.330 ns        ; control[4] ; data[2] ;
+; N/A   ; None              ; 9.320 ns        ; address[0] ; data[2] ;
+; N/A   ; None              ; 9.285 ns        ; address[1] ; data[3] ;
+; N/A   ; None              ; 9.181 ns        ; control[4] ; data[3] ;
+; N/A   ; None              ; 9.162 ns        ; address[1] ; data[2] ;
+; N/A   ; None              ; 9.153 ns        ; control[4] ; data[1] ;
+; N/A   ; None              ; 9.076 ns        ; control[0] ; data[2] ;
+; N/A   ; None              ; 9.073 ns        ; address[0] ; data[1] ;
+; N/A   ; None              ; 9.072 ns        ; control[2] ; data[4] ;
+; N/A   ; None              ; 8.951 ns        ; control[1] ; data[4] ;
+; N/A   ; None              ; 8.927 ns        ; control[0] ; data[3] ;
+; N/A   ; None              ; 8.906 ns        ; address[1] ; data[4] ;
+; N/A   ; None              ; 8.899 ns        ; control[0] ; data[1] ;
+; N/A   ; None              ; 8.838 ns        ; control[3] ; data[4] ;
+; N/A   ; None              ; 8.809 ns        ; control[2] ; data[2] ;
+; N/A   ; None              ; 8.793 ns        ; address[1] ; data[1] ;
+; N/A   ; None              ; 8.729 ns        ; control[4] ; data[0] ;
+; N/A   ; None              ; 8.688 ns        ; control[1] ; data[2] ;
+; N/A   ; None              ; 8.660 ns        ; control[2] ; data[3] ;
+; N/A   ; None              ; 8.632 ns        ; control[2] ; data[1] ;
+; N/A   ; None              ; 8.575 ns        ; control[3] ; data[2] ;
+; N/A   ; None              ; 8.539 ns        ; control[1] ; data[3] ;
+; N/A   ; None              ; 8.511 ns        ; control[1] ; data[1] ;
+; N/A   ; None              ; 8.475 ns        ; control[0] ; data[0] ;
+; N/A   ; None              ; 8.426 ns        ; control[3] ; data[3] ;
+; N/A   ; None              ; 8.398 ns        ; control[3] ; data[1] ;
+; N/A   ; None              ; 8.360 ns        ; address[0] ; data[4] ;
+; N/A   ; None              ; 8.208 ns        ; control[2] ; data[0] ;
+; N/A   ; None              ; 8.087 ns        ; control[1] ; data[0] ;
+; N/A   ; None              ; 7.974 ns        ; control[3] ; data[0] ;
+; N/A   ; None              ; 7.901 ns        ; address[1] ; data[0] ;
+; N/A   ; None              ; 7.546 ns        ; address[0] ; data[0] ;
++-------+-------------------+-----------------+------------+---------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; th                                                                                                                                                                                   ;
++-----------------------------------------+-----------------------------------------------------+-----------+------------+------------------------------------------------+------------+
+; Minimum Slack                           ; Required th                                         ; Actual th ; From       ; To                                             ; To Clock   ;
++-----------------------------------------+-----------------------------------------------------+-----------+------------+------------------------------------------------+------------+
+; N/A                                     ; None                                                ; 1.170 ns  ; data[1]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[4] ;
+; N/A                                     ; None                                                ; 1.006 ns  ; data[0]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.987 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[4] ;
+; N/A                                     ; None                                                ; 0.979 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[4] ;
+; N/A                                     ; None                                                ; 0.977 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[4] ;
+; N/A                                     ; None                                                ; 0.969 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[4] ;
+; N/A                                     ; None                                                ; 0.937 ns  ; data[1]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[4] ;
+; N/A                                     ; None                                                ; 0.913 ns  ; data[0]    ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.911 ns  ; data[2]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[4] ;
+; N/A                                     ; None                                                ; 0.876 ns  ; data[0]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.827 ns  ; data[3]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[4] ;
+; N/A                                     ; None                                                ; 0.811 ns  ; data[3]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; control[4] ;
+; N/A                                     ; None                                                ; 0.809 ns  ; data[1]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; clk        ;
+; N/A                                     ; None                                                ; 0.777 ns  ; data[1]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[2] ;
+; N/A                                     ; None                                                ; 0.746 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[4] ;
+; N/A                                     ; None                                                ; 0.746 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[4] ;
+; N/A                                     ; None                                                ; 0.745 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[4] ;
+; N/A                                     ; None                                                ; 0.745 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.737 ns  ; data[1]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[1] ;
+; N/A                                     ; None                                                ; 0.736 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[4] ;
+; N/A                                     ; None                                                ; 0.736 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[4] ;
+; N/A                                     ; None                                                ; 0.735 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[4] ;
+; N/A                                     ; None                                                ; 0.735 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.729 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; control[4] ;
+; N/A                                     ; None                                                ; 0.719 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; control[4] ;
+; N/A                                     ; None                                                ; 0.699 ns  ; control[2] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; control[4] ;
+; N/A                                     ; None                                                ; 0.692 ns  ; data[4]    ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; control[4] ;
+; N/A                                     ; None                                                ; 0.688 ns  ; data[4]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; control[4] ;
+; N/A                                     ; None                                                ; 0.670 ns  ; data[2]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[4] ;
+; N/A                                     ; None                                                ; 0.652 ns  ; control[1] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.647 ns  ; data[1]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[0] ;
+; N/A                                     ; None                                                ; 0.645 ns  ; data[0]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; clk        ;
+; N/A                                     ; None                                                ; 0.642 ns  ; control[2] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.626 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; clk        ;
+; N/A                                     ; None                                                ; 0.618 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; clk        ;
+; N/A                                     ; None                                                ; 0.616 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; clk        ;
+; N/A                                     ; None                                                ; 0.615 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.613 ns  ; data[0]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[2] ;
+; N/A                                     ; None                                                ; 0.612 ns  ; control[3] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[4] ;
+; N/A                                     ; None                                                ; 0.608 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; clk        ;
+; N/A                                     ; None                                                ; 0.605 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.604 ns  ; control[3] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[4] ;
+; N/A                                     ; None                                                ; 0.596 ns  ; data[4]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[4] ; control[4] ;
+; N/A                                     ; None                                                ; 0.594 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[2] ;
+; N/A                                     ; None                                                ; 0.586 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[2] ;
+; N/A                                     ; None                                                ; 0.584 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[2] ;
+; N/A                                     ; None                                                ; 0.576 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[2] ;
+; N/A                                     ; None                                                ; 0.576 ns  ; data[1]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; clk        ;
+; N/A                                     ; None                                                ; 0.573 ns  ; data[0]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[1] ;
+; N/A                                     ; None                                                ; 0.571 ns  ; control[0] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[4] ;
+; N/A                                     ; None                                                ; 0.563 ns  ; control[0] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[4] ;
+; N/A                                     ; None                                                ; 0.554 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[1] ;
+; N/A                                     ; None                                                ; 0.552 ns  ; data[0]    ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; clk        ;
+; N/A                                     ; None                                                ; 0.551 ns  ; data[1]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; address[1] ;
+; N/A                                     ; None                                                ; 0.550 ns  ; data[2]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; clk        ;
+; N/A                                     ; None                                                ; 0.546 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[1] ;
+; N/A                                     ; None                                                ; 0.544 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[1] ;
+; N/A                                     ; None                                                ; 0.544 ns  ; data[1]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[2] ;
+; N/A                                     ; None                                                ; 0.537 ns  ; data[1]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[3] ;
+; N/A                                     ; None                                                ; 0.536 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[1] ;
+; N/A                                     ; None                                                ; 0.520 ns  ; control[1] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; control[4] ;
+; N/A                                     ; None                                                ; 0.520 ns  ; data[0]    ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[2] ;
+; N/A                                     ; None                                                ; 0.518 ns  ; data[2]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[2] ;
+; N/A                                     ; None                                                ; 0.515 ns  ; data[0]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; clk        ;
+; N/A                                     ; None                                                ; 0.504 ns  ; data[1]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[1] ;
+; N/A                                     ; None                                                ; 0.486 ns  ; control[3] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; control[4] ;
+; N/A                                     ; None                                                ; 0.483 ns  ; data[0]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[0] ;
+; N/A                                     ; None                                                ; 0.483 ns  ; data[0]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; control[2] ;
+; N/A                                     ; None                                                ; 0.480 ns  ; data[0]    ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[1] ;
+; N/A                                     ; None                                                ; 0.478 ns  ; data[2]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[1] ;
+; N/A                                     ; None                                                ; 0.476 ns  ; data[0]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; address[1] ;
+; N/A                                     ; None                                                ; 0.466 ns  ; data[3]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; clk        ;
+; N/A                                     ; None                                                ; 0.464 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[0] ;
+; N/A                                     ; None                                                ; 0.456 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[0] ;
+; N/A                                     ; None                                                ; 0.454 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[0] ;
+; N/A                                     ; None                                                ; 0.450 ns  ; data[3]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; clk        ;
+; N/A                                     ; None                                                ; 0.446 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[0] ;
+; N/A                                     ; None                                                ; 0.443 ns  ; data[0]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; control[1] ;
+; N/A                                     ; None                                                ; 0.434 ns  ; data[3]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[2] ;
+; N/A                                     ; None                                                ; 0.418 ns  ; data[3]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; control[2] ;
+; N/A                                     ; None                                                ; 0.414 ns  ; data[1]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[0] ;
+; N/A                                     ; None                                                ; 0.407 ns  ; data[1]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; address[1] ;
+; N/A                                     ; None                                                ; 0.406 ns  ; control[4] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[4] ;
+; N/A                                     ; None                                                ; 0.399 ns  ; control[4] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[4] ;
+; N/A                                     ; None                                                ; 0.394 ns  ; data[3]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[1] ;
+; N/A                                     ; None                                                ; 0.390 ns  ; data[0]    ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[0] ;
+; N/A                                     ; None                                                ; 0.388 ns  ; data[1]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; address[0] ;
+; N/A                                     ; None                                                ; 0.388 ns  ; data[2]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[0] ;
+; N/A                                     ; None                                                ; 0.385 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; clk        ;
+; N/A                                     ; None                                                ; 0.385 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; clk        ;
+; N/A                                     ; None                                                ; 0.384 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; clk        ;
+; N/A                                     ; None                                                ; 0.384 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; clk        ;
+; N/A                                     ; None                                                ; 0.378 ns  ; data[3]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; control[1] ;
+; N/A                                     ; None                                                ; 0.375 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; clk        ;
+; N/A                                     ; None                                                ; 0.375 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; clk        ;
+; N/A                                     ; None                                                ; 0.374 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; clk        ;
+; N/A                                     ; None                                                ; 0.374 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; clk        ;
+; N/A                                     ; None                                                ; 0.373 ns  ; data[0]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[3] ;
+; N/A                                     ; None                                                ; 0.371 ns  ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[4] ;
+; N/A                                     ; None                                                ; 0.371 ns  ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[4] ;
+; N/A                                     ; None                                                ; 0.370 ns  ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[4] ;
+; N/A                                     ; None                                                ; 0.370 ns  ; control[3] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.368 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; clk        ;
+; N/A                                     ; None                                                ; 0.368 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; address[1] ;
+; N/A                                     ; None                                                ; 0.360 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; address[1] ;
+; N/A                                     ; None                                                ; 0.358 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; clk        ;
+; N/A                                     ; None                                                ; 0.358 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; address[1] ;
+; N/A                                     ; None                                                ; 0.354 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[3] ;
+; N/A                                     ; None                                                ; 0.354 ns  ; control[3] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; control[4] ;
+; N/A                                     ; None                                                ; 0.353 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[2] ;
+; N/A                                     ; None                                                ; 0.353 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[2] ;
+; N/A                                     ; None                                                ; 0.353 ns  ; data[0]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; control[0] ;
+; N/A                                     ; None                                                ; 0.352 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[2] ;
+; N/A                                     ; None                                                ; 0.352 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[2] ;
+; N/A                                     ; None                                                ; 0.350 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; address[1] ;
+; N/A                                     ; None                                                ; 0.346 ns  ; control[4] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; control[4] ;
+; N/A                                     ; None                                                ; 0.346 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[3] ;
+; N/A                                     ; None                                                ; 0.344 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[3] ;
+; N/A                                     ; None                                                ; 0.343 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[2] ;
+; N/A                                     ; None                                                ; 0.343 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[2] ;
+; N/A                                     ; None                                                ; 0.342 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[2] ;
+; N/A                                     ; None                                                ; 0.342 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[2] ;
+; N/A                                     ; None                                                ; 0.338 ns  ; control[2] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; clk        ;
+; N/A                                     ; None                                                ; 0.336 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[3] ;
+; N/A                                     ; None                                                ; 0.336 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; control[2] ;
+; N/A                                     ; None                                                ; 0.332 ns  ; control[2] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; control[4] ;
+; N/A                                     ; None                                                ; 0.332 ns  ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[4] ;
+; N/A                                     ; None                                                ; 0.332 ns  ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.331 ns  ; data[4]    ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; clk        ;
+; N/A                                     ; None                                                ; 0.330 ns  ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[4] ;
+; N/A                                     ; None                                                ; 0.330 ns  ; control[0] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[4] ;
+; N/A                                     ; None                                                ; 0.328 ns  ; control[2] ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; control[4] ;
+; N/A                                     ; None                                                ; 0.327 ns  ; data[4]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; clk        ;
+; N/A                                     ; None                                                ; 0.326 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; control[2] ;
+; N/A                                     ; None                                                ; 0.316 ns  ; control[0] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; control[4] ;
+; N/A                                     ; None                                                ; 0.313 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[1] ;
+; N/A                                     ; None                                                ; 0.313 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[1] ;
+; N/A                                     ; None                                                ; 0.312 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[1] ;
+; N/A                                     ; None                                                ; 0.312 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[1] ;
+; N/A                                     ; None                                                ; 0.309 ns  ; data[2]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; clk        ;
+; N/A                                     ; None                                                ; 0.306 ns  ; control[2] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; control[2] ;
+; N/A                                     ; None                                                ; 0.304 ns  ; data[1]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[3] ;
+; N/A                                     ; None                                                ; 0.304 ns  ; data[3]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[0] ;
+; N/A                                     ; None                                                ; 0.303 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[1] ;
+; N/A                                     ; None                                                ; 0.303 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[1] ;
+; N/A                                     ; None                                                ; 0.302 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[1] ;
+; N/A                                     ; None                                                ; 0.302 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[1] ;
+; N/A                                     ; None                                                ; 0.299 ns  ; data[4]    ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; control[2] ;
+; N/A                                     ; None                                                ; 0.297 ns  ; data[3]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; address[1] ;
+; N/A                                     ; None                                                ; 0.296 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; control[1] ;
+; N/A                                     ; None                                                ; 0.295 ns  ; data[4]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; control[2] ;
+; N/A                                     ; None                                                ; 0.292 ns  ; data[0]    ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; address[1] ;
+; N/A                                     ; None                                                ; 0.292 ns  ; data[2]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; address[1] ;
+; N/A                                     ; None                                                ; 0.291 ns  ; control[1] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; clk        ;
+; N/A                                     ; None                                                ; 0.289 ns  ; control[0] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; control[4] ;
+; N/A                                     ; None                                                ; 0.288 ns  ; data[3]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; control[0] ;
+; N/A                                     ; None                                                ; 0.286 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[3] ; control[1] ;
+; N/A                                     ; None                                                ; 0.281 ns  ; control[2] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; clk        ;
+; N/A                                     ; None                                                ; 0.280 ns  ; data[0]    ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[3] ;
+; N/A                                     ; None                                                ; 0.278 ns  ; data[2]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[3] ;
+; N/A                                     ; None                                                ; 0.277 ns  ; control[3] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.277 ns  ; data[2]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[2] ;
+; N/A                                     ; None                                                ; 0.266 ns  ; control[2] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[5] ; control[1] ;
+; N/A                                     ; None                                                ; 0.259 ns  ; control[1] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[2] ;
+; N/A                                     ; None                                                ; 0.259 ns  ; data[4]    ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[4] ; control[1] ;
+; N/A                                     ; None                                                ; 0.257 ns  ; data[0]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; address[1] ;
+; N/A                                     ; None                                                ; 0.255 ns  ; data[4]    ; lpm_dff0:inst3|lpm_ff:lpm_ff_component|dffs[4] ; control[1] ;
+; N/A                                     ; None                                                ; 0.254 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; clk        ;
+; N/A                                     ; None                                                ; 0.251 ns  ; control[3] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; clk        ;
+; N/A                                     ; None                                                ; 0.249 ns  ; control[2] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[2] ;
+; N/A                                     ; None                                                ; 0.244 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; clk        ;
+; N/A                                     ; None                                                ; 0.243 ns  ; control[3] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; clk        ;
+; N/A                                     ; None                                                ; 0.243 ns  ; data[0]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; control[3] ;
+; N/A                                     ; None                                                ; 0.240 ns  ; control[3] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.239 ns  ; control[0] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[4] ;
+; N/A                                     ; None                                                ; 0.237 ns  ; data[2]    ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[1] ;
+; N/A                                     ; None                                                ; 0.236 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[4] ; control[4] ;
+; N/A                                     ; None                                                ; 0.235 ns  ; data[4]    ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[4] ; clk        ;
+; N/A                                     ; None                                                ; 0.223 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[0] ;
+; N/A                                     ; None                                                ; 0.223 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[0] ;
+; N/A                                     ; None                                                ; 0.222 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[0] ;
+; N/A                                     ; None                                                ; 0.222 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[0] ;
+; N/A                                     ; None                                                ; 0.222 ns  ; control[1] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; control[2] ;
+; N/A                                     ; None                                                ; 0.219 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5] ; control[4] ;
+; N/A                                     ; None                                                ; 0.219 ns  ; control[1] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[1] ;
+; N/A                                     ; None                                                ; 0.219 ns  ; control[3] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; control[2] ;
+; N/A                                     ; None                                                ; 0.216 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; address[1] ;
+; N/A                                     ; None                                                ; 0.216 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; address[1] ;
+; N/A                                     ; None                                                ; 0.215 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; address[1] ;
+; N/A                                     ; None                                                ; 0.215 ns  ; control[1] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; address[1] ;
+; N/A                                     ; None                                                ; 0.213 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; control[0] ;
+; N/A                                     ; None                                                ; 0.213 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; control[0] ;
+; N/A                                     ; None                                                ; 0.212 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[3] ; control[0] ;
+; N/A                                     ; None                                                ; 0.212 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[0] ; control[0] ;
+; N/A                                     ; None                                                ; 0.212 ns  ; control[2] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[0] ; control[2] ;
+; N/A                                     ; None                                                ; 0.211 ns  ; control[3] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1] ; control[2] ;
+; N/A                                     ; None                                                ; 0.210 ns  ; control[0] ; lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[2] ; clk        ;
+; N/A                                     ; None                                                ; 0.209 ns  ; control[2] ; lpm_dff0:inst4|lpm_ff:lpm_ff_component|dffs[0] ; control[1] ;
+; N/A                                     ; None                                                ; 0.206 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[2] ; address[1] ;
+; N/A                                     ; None                                                ; 0.206 ns  ; control[2] ; lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[1] ; address[1] ;
+; Timing analysis restricted to 200 rows. ; To change the limit use Settings (Assignments menu) ;           ;            ;                                                ;            ;
++-----------------------------------------+-----------------------------------------------------+-----------+------------+------------------------------------------------+------------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 9.1 Build 222 10/21/2009 SJ Web Edition
+    Info: Processing started: Mon Oct 13 12:50:04 2025
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off COMMANDS -c GPR --timing_analysis_only
+Warning: Found pins functioning as undefined clocks and/or memory enables
+    Info: Assuming node "control[3]" is an undefined clock
+    Info: Assuming node "control[0]" is an undefined clock
+    Info: Assuming node "control[1]" is an undefined clock
+    Info: Assuming node "control[4]" is an undefined clock
+    Info: Assuming node "control[2]" is an undefined clock
+    Info: Assuming node "clk" is an undefined clock
+    Info: Assuming node "address[0]" is an undefined clock
+    Info: Assuming node "address[1]" is an undefined clock
+Warning: Found 5 node(s) in clock paths which may be acting as ripple and/or gated clocks -- node(s) analyzed as buffer(s) resulting in clock skew
+    Info: Detected gated clock "inst10" as buffer
+    Info: Detected gated clock "inst9" as buffer
+    Info: Detected gated clock "inst11" as buffer
+    Info: Detected gated clock "inst11~0" as buffer
+    Info: Detected gated clock "inst8" as buffer
+Info: No valid register-to-register data paths exist for clock "control[3]"
+Info: No valid register-to-register data paths exist for clock "control[0]"
+Info: No valid register-to-register data paths exist for clock "control[1]"
+Info: No valid register-to-register data paths exist for clock "control[4]"
+Info: No valid register-to-register data paths exist for clock "control[2]"
+Info: No valid register-to-register data paths exist for clock "clk"
+Info: No valid register-to-register data paths exist for clock "address[0]"
+Info: No valid register-to-register data paths exist for clock "address[1]"
+Info: tsu for register "lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5]" (data pin = "data[5]", clock pin = "address[0]") is 2.292 ns
+    Info: + Longest pin to register delay is 7.011 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = PIN_H16; Fanout = 1; PIN Node = 'data[5]'
+        Info: 2: + IC(0.000 ns) + CELL(0.817 ns) = 0.817 ns; Loc. = IOC_X5_Y27_N2; Fanout = 1; COMB Node = 'data~0'
+        Info: 3: + IC(5.009 ns) + CELL(0.053 ns) = 5.879 ns; Loc. = LCCOMB_X31_Y8_N26; Fanout = 4; COMB Node = 'lpm_bustri2:inst|lpm_bustri:lpm_bustri_component|din[5]~0'
+        Info: 4: + IC(0.823 ns) + CELL(0.309 ns) = 7.011 ns; Loc. = LCFF_X31_Y11_N3; Fanout = 1; REG Node = 'lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5]'
+        Info: Total cell delay = 1.179 ns ( 16.82 % )
+        Info: Total interconnect delay = 5.832 ns ( 83.18 % )
+    Info: + Micro setup delay of destination is 0.090 ns
+    Info: - Shortest clock path from clock "address[0]" to destination register is 4.809 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.817 ns) = 0.817 ns; Loc. = PIN_U10; Fanout = 10; CLK Node = 'address[0]'
+        Info: 2: + IC(1.163 ns) + CELL(0.154 ns) = 2.134 ns; Loc. = LCCOMB_X31_Y8_N10; Fanout = 1; COMB Node = 'inst8'
+        Info: 3: + IC(1.365 ns) + CELL(0.000 ns) = 3.499 ns; Loc. = CLKCTRL_G11; Fanout = 6; COMB Node = 'inst8~clkctrl'
+        Info: 4: + IC(0.692 ns) + CELL(0.618 ns) = 4.809 ns; Loc. = LCFF_X31_Y11_N3; Fanout = 1; REG Node = 'lpm_dff0:inst2|lpm_ff:lpm_ff_component|dffs[5]'
+        Info: Total cell delay = 1.589 ns ( 33.04 % )
+        Info: Total interconnect delay = 3.220 ns ( 66.96 % )
+Info: tco from clock "control[4]" to destination pin "data[5]" through register "lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5]" is 11.412 ns
+    Info: + Longest clock path from clock "control[4]" to source register is 6.524 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.810 ns) = 0.810 ns; Loc. = PIN_R18; Fanout = 8; CLK Node = 'control[4]'
+        Info: 2: + IC(1.624 ns) + CELL(0.272 ns) = 2.706 ns; Loc. = LCCOMB_X31_Y8_N0; Fanout = 4; COMB Node = 'inst11~0'
+        Info: 3: + IC(0.249 ns) + CELL(0.053 ns) = 3.008 ns; Loc. = LCCOMB_X31_Y8_N18; Fanout = 1; COMB Node = 'inst11'
+        Info: 4: + IC(2.230 ns) + CELL(0.000 ns) = 5.238 ns; Loc. = CLKCTRL_G1; Fanout = 6; COMB Node = 'inst11~clkctrl'
+        Info: 5: + IC(0.668 ns) + CELL(0.618 ns) = 6.524 ns; Loc. = LCFF_X31_Y11_N1; Fanout = 1; REG Node = 'lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5]'
+        Info: Total cell delay = 1.753 ns ( 26.87 % )
+        Info: Total interconnect delay = 4.771 ns ( 73.13 % )
+    Info: + Micro clock to output delay of source is 0.094 ns
+    Info: + Longest register to pin delay is 4.794 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X31_Y11_N1; Fanout = 1; REG Node = 'lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[5]'
+        Info: 2: + IC(0.247 ns) + CELL(0.357 ns) = 0.604 ns; Loc. = LCCOMB_X31_Y11_N2; Fanout = 1; COMB Node = 'lpm_mux0:inst12|lpm_mux:lpm_mux_component|mux_vnc:auto_generated|l2_w5_n0_mux_dataout~0'
+        Info: 3: + IC(2.248 ns) + CELL(1.942 ns) = 4.794 ns; Loc. = PIN_H16; Fanout = 0; PIN Node = 'data[5]'
+        Info: Total cell delay = 2.299 ns ( 47.96 % )
+        Info: Total interconnect delay = 2.495 ns ( 52.04 % )
+Info: Longest tpd from source pin "control[4]" to destination pin "data[5]" is 10.592 ns
+    Info: 1: + IC(0.000 ns) + CELL(0.810 ns) = 0.810 ns; Loc. = PIN_R18; Fanout = 8; CLK Node = 'control[4]'
+    Info: 2: + IC(4.765 ns) + CELL(0.366 ns) = 5.941 ns; Loc. = LCCOMB_X31_Y8_N22; Fanout = 6; COMB Node = 'lpm_decode4:inst13|lpm_decode:lpm_decode_component|decode_d9f:auto_generated|w_anode219w[3]'
+    Info: 3: + IC(2.719 ns) + CELL(1.932 ns) = 10.592 ns; Loc. = PIN_H16; Fanout = 0; PIN Node = 'data[5]'
+    Info: Total cell delay = 3.108 ns ( 29.34 % )
+    Info: Total interconnect delay = 7.484 ns ( 70.66 % )
+Info: th for register "lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1]" (data pin = "data[1]", clock pin = "control[4]") is 1.170 ns
+    Info: + Longest clock path from clock "control[4]" to destination register is 6.520 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.810 ns) = 0.810 ns; Loc. = PIN_R18; Fanout = 8; CLK Node = 'control[4]'
+        Info: 2: + IC(1.624 ns) + CELL(0.272 ns) = 2.706 ns; Loc. = LCCOMB_X31_Y8_N0; Fanout = 4; COMB Node = 'inst11~0'
+        Info: 3: + IC(0.249 ns) + CELL(0.053 ns) = 3.008 ns; Loc. = LCCOMB_X31_Y8_N18; Fanout = 1; COMB Node = 'inst11'
+        Info: 4: + IC(2.230 ns) + CELL(0.000 ns) = 5.238 ns; Loc. = CLKCTRL_G1; Fanout = 6; COMB Node = 'inst11~clkctrl'
+        Info: 5: + IC(0.664 ns) + CELL(0.618 ns) = 6.520 ns; Loc. = LCFF_X31_Y5_N7; Fanout = 1; REG Node = 'lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1]'
+        Info: Total cell delay = 1.753 ns ( 26.89 % )
+        Info: Total interconnect delay = 4.767 ns ( 73.11 % )
+    Info: + Micro hold delay of destination is 0.149 ns
+    Info: - Shortest pin to register delay is 5.499 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = PIN_U5; Fanout = 1; PIN Node = 'data[1]'
+        Info: 2: + IC(0.000 ns) + CELL(0.810 ns) = 0.810 ns; Loc. = IOC_X40_Y4_N2; Fanout = 1; COMB Node = 'data~4'
+        Info: 3: + IC(3.850 ns) + CELL(0.053 ns) = 4.713 ns; Loc. = LCCOMB_X30_Y4_N20; Fanout = 4; COMB Node = 'lpm_bustri2:inst|lpm_bustri:lpm_bustri_component|din[1]~4'
+        Info: 4: + IC(0.578 ns) + CELL(0.053 ns) = 5.344 ns; Loc. = LCCOMB_X31_Y5_N6; Fanout = 1; COMB Node = 'lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1]~feeder'
+        Info: 5: + IC(0.000 ns) + CELL(0.155 ns) = 5.499 ns; Loc. = LCFF_X31_Y5_N7; Fanout = 1; REG Node = 'lpm_dff0:inst5|lpm_ff:lpm_ff_component|dffs[1]'
+        Info: Total cell delay = 1.071 ns ( 19.48 % )
+        Info: Total interconnect delay = 4.428 ns ( 80.52 % )
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 2 warnings
+    Info: Peak virtual memory: 181 megabytes
+    Info: Processing ended: Mon Oct 13 12:50:04 2025
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+
+

@@ -1,0 +1,485 @@
+Simulator report for CU
+Tue Oct 21 17:34:35 2025
+Quartus II Version 9.1 Build 222 10/21/2009 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Simulator Summary
+  3. Simulator Settings
+  4. Simulation Waveforms
+  5. Coverage Summary
+  6. Complete 1/0-Value Coverage
+  7. Missing 1-Value Coverage
+  8. Missing 0-Value Coverage
+  9. Simulator INI Usage
+ 10. Simulator Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------+
+; Simulator Summary                          ;
++-----------------------------+--------------+
+; Type                        ; Value        ;
++-----------------------------+--------------+
+; Simulation Start Time       ; 0 ps         ;
+; Simulation End Time         ; 1.0 us       ;
+; Simulation Netlist Size     ; 239 nodes    ;
+; Simulation Coverage         ;      50.20 % ;
+; Total Number of Transitions ; 2615         ;
+; Simulation Breakpoints      ; 0            ;
+; Family                      ; Stratix II   ;
++-----------------------------+--------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------+
+; Simulator Settings                                                                                                      ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+; Option                                                                                     ; Setting    ; Default Value ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+; Simulation mode                                                                            ; Functional ; Timing        ;
+; Start time                                                                                 ; 0 ns       ; 0 ns          ;
+; Simulation results format                                                                  ; CVWF       ;               ;
+; Vector input source                                                                        ; CU.vwf     ;               ;
+; Add pins automatically to simulation output waveforms                                      ; On         ; On            ;
+; Check outputs                                                                              ; Off        ; Off           ;
+; Report simulation coverage                                                                 ; On         ; On            ;
+; Display complete 1/0 value coverage report                                                 ; On         ; On            ;
+; Display missing 1-value coverage report                                                    ; On         ; On            ;
+; Display missing 0-value coverage report                                                    ; On         ; On            ;
+; Detect setup and hold time violations                                                      ; Off        ; Off           ;
+; Detect glitches                                                                            ; Off        ; Off           ;
+; Disable timing delays in Timing Simulation                                                 ; Off        ; Off           ;
+; Generate Signal Activity File                                                              ; Off        ; Off           ;
+; Generate VCD File for PowerPlay Power Analyzer                                             ; Off        ; Off           ;
+; Group bus channels in simulation results                                                   ; Off        ; Off           ;
+; Preserve fewer signal transitions to reduce memory requirements                            ; On         ; On            ;
+; Trigger vector comparison with the specified mode                                          ; INPUT_EDGE ; INPUT_EDGE    ;
+; Disable setup and hold time violations detection in input registers of bi-directional pins ; Off        ; Off           ;
+; Overwrite Waveform Inputs With Simulation Outputs                                          ; Off        ;               ;
+; Perform Glitch Filtering in Timing Simulation                                              ; Auto       ; Auto          ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+
+
++----------------------+
+; Simulation Waveforms ;
++----------------------+
+Waveform report data cannot be output to ASCII.
+Please use Quartus II to view the waveform report data.
+
+
++--------------------------------------------------------------------+
+; Coverage Summary                                                   ;
++-----------------------------------------------------+--------------+
+; Type                                                ; Value        ;
++-----------------------------------------------------+--------------+
+; Total coverage as a percentage                      ;      50.20 % ;
+; Total nodes checked                                 ; 239          ;
+; Total output ports checked                          ; 247          ;
+; Total output ports with complete 1/0-value coverage ; 124          ;
+; Total output ports with no 1/0-value coverage       ; 37           ;
+; Total output ports with no 1-value coverage         ; 63           ;
+; Total output ports with no 0-value coverage         ; 97           ;
++-----------------------------------------------------+--------------+
+
+
+The following table displays output ports that toggle between 1 and 0 during simulation.
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Complete 1/0-Value Coverage                                                                                                                                                                                                                                ;
++--------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+------------------+
+; Node Name                                                                                                          ; Output Port Name                                                                                                   ; Output Port Type ;
++--------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+------------------+
+; |CU|address[8]                                                                                                     ; |CU|address[8]                                                                                                     ; pin_out          ;
+; |CU|address[7]                                                                                                     ; |CU|address[7]                                                                                                     ; pin_out          ;
+; |CU|address[6]                                                                                                     ; |CU|address[6]                                                                                                     ; pin_out          ;
+; |CU|address[5]                                                                                                     ; |CU|address[5]                                                                                                     ; pin_out          ;
+; |CU|address[3]                                                                                                     ; |CU|address[3]                                                                                                     ; pin_out          ;
+; |CU|address[2]                                                                                                     ; |CU|address[2]                                                                                                     ; pin_out          ;
+; |CU|address[1]                                                                                                     ; |CU|address[1]                                                                                                     ; pin_out          ;
+; |CU|address[0]                                                                                                     ; |CU|address[0]                                                                                                     ; pin_out          ;
+; |CU|address~1                                                                                                      ; |CU|address~1                                                                                                      ; out0             ;
+; |CU|address~2                                                                                                      ; |CU|address~2                                                                                                      ; out0             ;
+; |CU|address~3                                                                                                      ; |CU|address~3                                                                                                      ; out0             ;
+; |CU|address~4                                                                                                      ; |CU|address~4                                                                                                      ; out0             ;
+; |CU|address~6                                                                                                      ; |CU|address~6                                                                                                      ; out0             ;
+; |CU|address~7                                                                                                      ; |CU|address~7                                                                                                      ; out0             ;
+; |CU|address~8                                                                                                      ; |CU|address~8                                                                                                      ; out0             ;
+; |CU|address~9                                                                                                      ; |CU|address~9                                                                                                      ; out0             ;
+; |CU|inst29                                                                                                         ; |CU|inst29                                                                                                         ; out0             ;
+; |CU|clk                                                                                                            ; |CU|clk                                                                                                            ; out              ;
+; |CU|data[5]                                                                                                        ; |CU|data[5]                                                                                                        ; out              ;
+; |CU|data[5]                                                                                                        ; |CU|data[5]~result                                                                                                 ; pin_out          ;
+; |CU|data[4]                                                                                                        ; |CU|data[4]                                                                                                        ; out              ;
+; |CU|data[4]                                                                                                        ; |CU|data[4]~result                                                                                                 ; pin_out          ;
+; |CU|data[3]                                                                                                        ; |CU|data[3]                                                                                                        ; out              ;
+; |CU|data[3]                                                                                                        ; |CU|data[3]~result                                                                                                 ; pin_out          ;
+; |CU|data[2]                                                                                                        ; |CU|data[2]                                                                                                        ; out              ;
+; |CU|data[2]                                                                                                        ; |CU|data[2]~result                                                                                                 ; pin_out          ;
+; |CU|data[1]                                                                                                        ; |CU|data[1]                                                                                                        ; out              ;
+; |CU|data[1]                                                                                                        ; |CU|data[1]~result                                                                                                 ; pin_out          ;
+; |CU|data[0]                                                                                                        ; |CU|data[0]                                                                                                        ; out              ;
+; |CU|data[0]                                                                                                        ; |CU|data[0]~result                                                                                                 ; pin_out          ;
+; |CU|data~0                                                                                                         ; |CU|data~0                                                                                                         ; out0             ;
+; |CU|data~1                                                                                                         ; |CU|data~1                                                                                                         ; out0             ;
+; |CU|data~2                                                                                                         ; |CU|data~2                                                                                                         ; out0             ;
+; |CU|data~3                                                                                                         ; |CU|data~3                                                                                                         ; out0             ;
+; |CU|data~4                                                                                                         ; |CU|data~4                                                                                                         ; out0             ;
+; |CU|data~5                                                                                                         ; |CU|data~5                                                                                                         ; out0             ;
+; |CU|inst34                                                                                                         ; |CU|inst34                                                                                                         ; out0             ;
+; |CU|inst33                                                                                                         ; |CU|inst33                                                                                                         ; out0             ;
+; |CU|inst3                                                                                                          ; |CU|inst3                                                                                                          ; out0             ;
+; |CU|inst1                                                                                                          ; |CU|inst1                                                                                                          ; out0             ;
+; |CU|inst2                                                                                                          ; |CU|inst2                                                                                                          ; out0             ;
+; |CU|control[4]                                                                                                     ; |CU|control[4]                                                                                                     ; pin_out          ;
+; |CU|control[2]                                                                                                     ; |CU|control[2]                                                                                                     ; pin_out          ;
+; |CU|control[1]                                                                                                     ; |CU|control[1]                                                                                                     ; pin_out          ;
+; |CU|inst11                                                                                                         ; |CU|inst11                                                                                                         ; out0             ;
+; |CU|inst15                                                                                                         ; |CU|inst15                                                                                                         ; out0             ;
+; |CU|data_test_3[5]                                                                                                 ; |CU|data_test_3[5]                                                                                                 ; pin_out          ;
+; |CU|data_test_3[4]                                                                                                 ; |CU|data_test_3[4]                                                                                                 ; pin_out          ;
+; |CU|data_test_3[3]                                                                                                 ; |CU|data_test_3[3]                                                                                                 ; pin_out          ;
+; |CU|data_test_3[2]                                                                                                 ; |CU|data_test_3[2]                                                                                                 ; pin_out          ;
+; |CU|data_test_3[1]                                                                                                 ; |CU|data_test_3[1]                                                                                                 ; pin_out          ;
+; |CU|data_test_3[0]                                                                                                 ; |CU|data_test_3[0]                                                                                                 ; pin_out          ;
+; |CU|tact_coder:inst14|inst                                                                                         ; |CU|tact_coder:inst14|inst                                                                                         ; out0             ;
+; |CU|CONTROL_SELECTOR:inst22|lpm_mux2:inst6|lpm_mux:lpm_mux_component|mux_1oc:auto_generated|l2_w1_n0_mux_dataout~0 ; |CU|CONTROL_SELECTOR:inst22|lpm_mux2:inst6|lpm_mux:lpm_mux_component|mux_1oc:auto_generated|l2_w1_n0_mux_dataout~0 ; out0             ;
+; |CU|CONTROL_SELECTOR:inst22|lpm_mux2:inst6|lpm_mux:lpm_mux_component|mux_1oc:auto_generated|l2_w2_n0_mux_dataout~1 ; |CU|CONTROL_SELECTOR:inst22|lpm_mux2:inst6|lpm_mux:lpm_mux_component|mux_1oc:auto_generated|l2_w2_n0_mux_dataout~1 ; out0             ;
+; |CU|CONTROL_SELECTOR:inst22|lpm_mux2:inst6|lpm_mux:lpm_mux_component|mux_1oc:auto_generated|l2_w4_n0_mux_dataout~1 ; |CU|CONTROL_SELECTOR:inst22|lpm_mux2:inst6|lpm_mux:lpm_mux_component|mux_1oc:auto_generated|l2_w4_n0_mux_dataout~1 ; out0             ;
+; |CU|CONTROL_SELECTOR:inst22|lpm_mux2:inst6|lpm_mux:lpm_mux_component|mux_1oc:auto_generated|l2_w4_n0_mux_dataout   ; |CU|CONTROL_SELECTOR:inst22|lpm_mux2:inst6|lpm_mux:lpm_mux_component|mux_1oc:auto_generated|l2_w4_n0_mux_dataout   ; out0             ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[2]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[2]                                                          ; regout           ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[1]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[1]                                                          ; regout           ;
+; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[3]                                              ; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[3]                                              ; out              ;
+; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[2]                                              ; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[2]                                              ; out              ;
+; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[1]                                              ; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[1]                                              ; out              ;
+; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[0]                                              ; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[0]                                              ; out              ;
+; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita0                ; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita0                ; sumout           ;
+; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita0                ; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita0~COUT           ; cout             ;
+; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita1                ; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita1                ; sumout           ;
+; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita1                ; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita1~COUT           ; cout             ;
+; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita2                ; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita2                ; sumout           ;
+; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita2                ; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita2~COUT           ; cout             ;
+; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita3                ; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_comb_bita3                ; sumout           ;
+; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_reg_bit1a[3]              ; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|safe_q[3]                         ; regout           ;
+; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_reg_bit1a[2]              ; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|safe_q[2]                         ; regout           ;
+; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_reg_bit1a[1]              ; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|safe_q[1]                         ; regout           ;
+; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|counter_reg_bit1a[0]              ; |CU|lpm_counter1:inst6|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|safe_q[0]                         ; regout           ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode112w[3]                     ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode112w[3]                     ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode112w[2]                     ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode112w[2]                     ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode112w[1]                     ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode112w[1]                     ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode21w[3]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode21w[3]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode21w[2]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode21w[2]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode21w[1]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode21w[1]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode31w[3]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode31w[3]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode31w[2]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode31w[2]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode31w[1]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode31w[1]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode41w[3]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode41w[3]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode41w[2]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode41w[2]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode41w[1]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode41w[1]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode51w[3]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode51w[3]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode51w[2]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode51w[2]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode51w[1]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode51w[1]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode61w[3]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode61w[3]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode61w[2]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode61w[2]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode61w[1]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode61w[1]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode71w[3]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode71w[3]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode71w[2]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode71w[2]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode71w[1]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode71w[1]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode81w[3]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode81w[3]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode81w[2]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode81w[2]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode81w[1]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode81w[1]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode91w[3]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode91w[3]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode91w[2]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode91w[2]                      ; out0             ;
+; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode91w[1]                      ; |CU|lpm_decode5:inst7|lpm_decode:lpm_decode_component|decode_e9f:auto_generated|w_anode91w[1]                      ; out0             ;
+; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[8]                                            ; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[8]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[7]                                            ; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[7]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[6]                                            ; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[6]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[5]                                            ; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[5]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[3]                                            ; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[3]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[2]                                            ; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[2]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[1]                                            ; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[1]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[0]                                            ; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[0]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[8]                                            ; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[8]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[7]                                            ; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[7]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[6]                                            ; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[6]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[5]                                            ; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[5]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[3]                                            ; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[3]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[2]                                            ; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[2]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[1]                                            ; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[1]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[0]                                            ; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[0]                                            ; out              ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~0                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~0                 ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~1                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~1                 ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~2                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~2                 ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~3                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~3                 ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~4                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~4                 ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~5                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~5                 ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~6                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~6                 ; out0             ;
++--------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 1 during simulation.
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 1-Value Coverage                                                                                                                                                                                                                                   ;
++--------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+------------------+
+; Node Name                                                                                                          ; Output Port Name                                                                                                   ; Output Port Type ;
++--------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+------------------+
+; |CU|address[9]                                                                                                     ; |CU|address[9]                                                                                                     ; pin_out          ;
+; |CU|address[4]                                                                                                     ; |CU|address[4]                                                                                                     ; pin_out          ;
+; |CU|address~0                                                                                                      ; |CU|address~0                                                                                                      ; out0             ;
+; |CU|address~5                                                                                                      ; |CU|address~5                                                                                                      ; out0             ;
+; |CU|command_test[17]                                                                                               ; |CU|command_test[17]                                                                                               ; pin_out          ;
+; |CU|command_test[11]                                                                                               ; |CU|command_test[11]                                                                                               ; pin_out          ;
+; |CU|command_test[6]                                                                                                ; |CU|command_test[6]                                                                                                ; pin_out          ;
+; |CU|command_test[0]                                                                                                ; |CU|command_test[0]                                                                                                ; pin_out          ;
+; |CU|control[3]                                                                                                     ; |CU|control[3]                                                                                                     ; pin_out          ;
+; |CU|control[0]                                                                                                     ; |CU|control[0]                                                                                                     ; pin_out          ;
+; |CU|data_test_2[5]                                                                                                 ; |CU|data_test_2[5]                                                                                                 ; pin_out          ;
+; |CU|data_test_2[4]                                                                                                 ; |CU|data_test_2[4]                                                                                                 ; pin_out          ;
+; |CU|data_test_2[1]                                                                                                 ; |CU|data_test_2[1]                                                                                                 ; pin_out          ;
+; |CU|data_test_2[0]                                                                                                 ; |CU|data_test_2[0]                                                                                                 ; pin_out          ;
+; |CU|dr:inst13|lpm_bustri3:inst1|lpm_bustri:lpm_bustri_component|dout[5]                                            ; |CU|dr:inst13|lpm_bustri3:inst1|lpm_bustri:lpm_bustri_component|dout[5]                                            ; out              ;
+; |CU|dr:inst13|lpm_bustri3:inst1|lpm_bustri:lpm_bustri_component|dout[4]                                            ; |CU|dr:inst13|lpm_bustri3:inst1|lpm_bustri:lpm_bustri_component|dout[4]                                            ; out              ;
+; |CU|dr:inst13|lpm_bustri3:inst1|lpm_bustri:lpm_bustri_component|dout[1]                                            ; |CU|dr:inst13|lpm_bustri3:inst1|lpm_bustri:lpm_bustri_component|dout[1]                                            ; out              ;
+; |CU|dr:inst13|lpm_bustri3:inst1|lpm_bustri:lpm_bustri_component|dout[0]                                            ; |CU|dr:inst13|lpm_bustri3:inst1|lpm_bustri:lpm_bustri_component|dout[0]                                            ; out              ;
+; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                        ; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                        ; regout           ;
+; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]                                                        ; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]                                                        ; regout           ;
+; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]                                                        ; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]                                                        ; regout           ;
+; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; regout           ;
+; |CU|dr:inst13|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[5]                                            ; |CU|dr:inst13|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[5]                                            ; out              ;
+; |CU|dr:inst13|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[4]                                            ; |CU|dr:inst13|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[4]                                            ; out              ;
+; |CU|dr:inst13|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[1]                                            ; |CU|dr:inst13|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[1]                                            ; out              ;
+; |CU|dr:inst13|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[0]                                            ; |CU|dr:inst13|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[0]                                            ; out              ;
+; |CU|CONTROL_SELECTOR:inst22|lpm_mux2:inst6|lpm_mux:lpm_mux_component|mux_1oc:auto_generated|l2_w0_n0_mux_dataout~0 ; |CU|CONTROL_SELECTOR:inst22|lpm_mux2:inst6|lpm_mux:lpm_mux_component|mux_1oc:auto_generated|l2_w0_n0_mux_dataout~0 ; out0             ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[9]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[9]                                                          ; regout           ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[8]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[8]                                                          ; regout           ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[7]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[7]                                                          ; regout           ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[6]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[6]                                                          ; regout           ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[5]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[5]                                                          ; regout           ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[4]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[4]                                                          ; regout           ;
+; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[9]                                              ; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[9]                                              ; out              ;
+; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[8]                                              ; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[8]                                              ; out              ;
+; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[7]                                              ; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[7]                                              ; out              ;
+; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[6]                                              ; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[6]                                              ; out              ;
+; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[5]                                              ; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[5]                                              ; out              ;
+; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[4]                                              ; |CU|ip:inst|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[4]                                              ; out              ;
+; |CU|ir:inst18|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[0]                                            ; |CU|ir:inst18|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[0]                                            ; out              ;
+; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; regout           ;
+; |CU|ir:inst10|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[5]                                            ; |CU|ir:inst10|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[5]                                            ; out              ;
+; |CU|ir:inst10|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[0]                                            ; |CU|ir:inst10|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[0]                                            ; out              ;
+; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                        ; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                        ; regout           ;
+; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; regout           ;
+; |CU|ir:inst8|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[5]                                             ; |CU|ir:inst8|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[5]                                             ; out              ;
+; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                         ; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                         ; regout           ;
+; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[9]                                            ; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[9]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[4]                                            ; |CU|ar:inst12|lpm_bustri2:inst4|lpm_bustri:lpm_bustri_component|dout[4]                                            ; out              ;
+; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[9]                                                        ; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[9]                                                        ; regout           ;
+; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[4]                                                        ; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[4]                                                        ; regout           ;
+; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[9]                                            ; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[9]                                            ; out              ;
+; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[4]                                            ; |CU|ar:inst12|lpm_bustri2:inst3|lpm_bustri:lpm_bustri_component|dout[4]                                            ; out              ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~7                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~7                 ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~8                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~8                 ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~9                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~9                 ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~10                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~10                ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~11                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~11                ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~12                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~12                ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~13                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~13                ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~14                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~14                ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~15                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~15                ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~16                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~16                ; out0             ;
++--------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 0 during simulation.
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 0-Value Coverage                                                                                                                                                                                                                                   ;
++--------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+------------------+
+; Node Name                                                                                                          ; Output Port Name                                                                                                   ; Output Port Type ;
++--------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+------------------+
+; |CU|command_test[17]                                                                                               ; |CU|command_test[17]                                                                                               ; pin_out          ;
+; |CU|command_test[16]                                                                                               ; |CU|command_test[16]                                                                                               ; pin_out          ;
+; |CU|command_test[15]                                                                                               ; |CU|command_test[15]                                                                                               ; pin_out          ;
+; |CU|command_test[14]                                                                                               ; |CU|command_test[14]                                                                                               ; pin_out          ;
+; |CU|command_test[13]                                                                                               ; |CU|command_test[13]                                                                                               ; pin_out          ;
+; |CU|command_test[12]                                                                                               ; |CU|command_test[12]                                                                                               ; pin_out          ;
+; |CU|command_test[11]                                                                                               ; |CU|command_test[11]                                                                                               ; pin_out          ;
+; |CU|command_test[10]                                                                                               ; |CU|command_test[10]                                                                                               ; pin_out          ;
+; |CU|command_test[9]                                                                                                ; |CU|command_test[9]                                                                                                ; pin_out          ;
+; |CU|command_test[8]                                                                                                ; |CU|command_test[8]                                                                                                ; pin_out          ;
+; |CU|command_test[7]                                                                                                ; |CU|command_test[7]                                                                                                ; pin_out          ;
+; |CU|command_test[6]                                                                                                ; |CU|command_test[6]                                                                                                ; pin_out          ;
+; |CU|command_test[5]                                                                                                ; |CU|command_test[5]                                                                                                ; pin_out          ;
+; |CU|command_test[4]                                                                                                ; |CU|command_test[4]                                                                                                ; pin_out          ;
+; |CU|command_test[3]                                                                                                ; |CU|command_test[3]                                                                                                ; pin_out          ;
+; |CU|command_test[2]                                                                                                ; |CU|command_test[2]                                                                                                ; pin_out          ;
+; |CU|command_test[1]                                                                                                ; |CU|command_test[1]                                                                                                ; pin_out          ;
+; |CU|command_test[0]                                                                                                ; |CU|command_test[0]                                                                                                ; pin_out          ;
+; |CU|control[3]                                                                                                     ; |CU|control[3]                                                                                                     ; pin_out          ;
+; |CU|control[0]                                                                                                     ; |CU|control[0]                                                                                                     ; pin_out          ;
+; |CU|data_test_2[5]                                                                                                 ; |CU|data_test_2[5]                                                                                                 ; pin_out          ;
+; |CU|data_test_2[4]                                                                                                 ; |CU|data_test_2[4]                                                                                                 ; pin_out          ;
+; |CU|data_test_2[3]                                                                                                 ; |CU|data_test_2[3]                                                                                                 ; pin_out          ;
+; |CU|data_test_2[2]                                                                                                 ; |CU|data_test_2[2]                                                                                                 ; pin_out          ;
+; |CU|data_test_2[1]                                                                                                 ; |CU|data_test_2[1]                                                                                                 ; pin_out          ;
+; |CU|data_test_2[0]                                                                                                 ; |CU|data_test_2[0]                                                                                                 ; pin_out          ;
+; |CU|dr:inst13|lpm_bustri3:inst1|lpm_bustri:lpm_bustri_component|dout[3]                                            ; |CU|dr:inst13|lpm_bustri3:inst1|lpm_bustri:lpm_bustri_component|dout[3]                                            ; out              ;
+; |CU|dr:inst13|lpm_bustri3:inst1|lpm_bustri:lpm_bustri_component|dout[2]                                            ; |CU|dr:inst13|lpm_bustri3:inst1|lpm_bustri:lpm_bustri_component|dout[2]                                            ; out              ;
+; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                        ; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                        ; regout           ;
+; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]                                                        ; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]                                                        ; regout           ;
+; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[3]                                                        ; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[3]                                                        ; regout           ;
+; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[2]                                                        ; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[2]                                                        ; regout           ;
+; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]                                                        ; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]                                                        ; regout           ;
+; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; |CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; regout           ;
+; |CU|dr:inst13|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[3]                                            ; |CU|dr:inst13|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[3]                                            ; out              ;
+; |CU|dr:inst13|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[2]                                            ; |CU|dr:inst13|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[2]                                            ; out              ;
+; |CU|CONTROL_SELECTOR:inst22|lpm_mux2:inst6|lpm_mux:lpm_mux_component|mux_1oc:auto_generated|l2_w0_n0_mux_dataout~0 ; |CU|CONTROL_SELECTOR:inst22|lpm_mux2:inst6|lpm_mux:lpm_mux_component|mux_1oc:auto_generated|l2_w0_n0_mux_dataout~0 ; out0             ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[9]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[9]                                                          ; regout           ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[8]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[8]                                                          ; regout           ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[7]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[7]                                                          ; regout           ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[6]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[6]                                                          ; regout           ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[5]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[5]                                                          ; regout           ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[4]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[4]                                                          ; regout           ;
+; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[3]                                                          ; |CU|ip:inst|lpm_dff1:inst|lpm_ff:lpm_ff_component|dffs[3]                                                          ; regout           ;
+; |CU|ir:inst18|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[5]                                            ; |CU|ir:inst18|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[5]                                            ; out              ;
+; |CU|ir:inst18|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[4]                                            ; |CU|ir:inst18|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[4]                                            ; out              ;
+; |CU|ir:inst18|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[3]                                            ; |CU|ir:inst18|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[3]                                            ; out              ;
+; |CU|ir:inst18|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[2]                                            ; |CU|ir:inst18|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[2]                                            ; out              ;
+; |CU|ir:inst18|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[1]                                            ; |CU|ir:inst18|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[1]                                            ; out              ;
+; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                        ; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                        ; regout           ;
+; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]                                                        ; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]                                                        ; regout           ;
+; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[3]                                                        ; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[3]                                                        ; regout           ;
+; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[2]                                                        ; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[2]                                                        ; regout           ;
+; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]                                                        ; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]                                                        ; regout           ;
+; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; |CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; regout           ;
+; |CU|ir:inst10|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[4]                                            ; |CU|ir:inst10|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[4]                                            ; out              ;
+; |CU|ir:inst10|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[3]                                            ; |CU|ir:inst10|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[3]                                            ; out              ;
+; |CU|ir:inst10|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[2]                                            ; |CU|ir:inst10|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[2]                                            ; out              ;
+; |CU|ir:inst10|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[1]                                            ; |CU|ir:inst10|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[1]                                            ; out              ;
+; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                        ; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                        ; regout           ;
+; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]                                                        ; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]                                                        ; regout           ;
+; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[3]                                                        ; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[3]                                                        ; regout           ;
+; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[2]                                                        ; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[2]                                                        ; regout           ;
+; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]                                                        ; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]                                                        ; regout           ;
+; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; |CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; regout           ;
+; |CU|ir:inst8|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[4]                                             ; |CU|ir:inst8|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[4]                                             ; out              ;
+; |CU|ir:inst8|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[3]                                             ; |CU|ir:inst8|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[3]                                             ; out              ;
+; |CU|ir:inst8|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[2]                                             ; |CU|ir:inst8|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[2]                                             ; out              ;
+; |CU|ir:inst8|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[1]                                             ; |CU|ir:inst8|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[1]                                             ; out              ;
+; |CU|ir:inst8|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[0]                                             ; |CU|ir:inst8|lpm_bustri3:inst2|lpm_bustri:lpm_bustri_component|dout[0]                                             ; out              ;
+; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                         ; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]                                                         ; regout           ;
+; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]                                                         ; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]                                                         ; regout           ;
+; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[3]                                                         ; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[3]                                                         ; regout           ;
+; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[2]                                                         ; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[2]                                                         ; regout           ;
+; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]                                                         ; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]                                                         ; regout           ;
+; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                         ; |CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]                                                         ; regout           ;
+; |CU|lpm_decode1:inst9|lpm_decode:lpm_decode_component|decode_p7f:auto_generated|w_anode15w[2]                      ; |CU|lpm_decode1:inst9|lpm_decode:lpm_decode_component|decode_p7f:auto_generated|w_anode15w[2]                      ; out0             ;
+; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[9]                                                        ; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[9]                                                        ; regout           ;
+; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[8]                                                        ; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[8]                                                        ; regout           ;
+; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[7]                                                        ; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[7]                                                        ; regout           ;
+; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[6]                                                        ; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[6]                                                        ; regout           ;
+; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[5]                                                        ; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[5]                                                        ; regout           ;
+; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[4]                                                        ; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[4]                                                        ; regout           ;
+; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[3]                                                        ; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[3]                                                        ; regout           ;
+; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[2]                                                        ; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[2]                                                        ; regout           ;
+; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[1]                                                        ; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[1]                                                        ; regout           ;
+; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; |CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[0]                                                        ; regout           ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~7                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~7                 ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~8                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~8                 ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~9                 ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~9                 ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~10                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~10                ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~11                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~11                ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~12                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~12                ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~13                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~13                ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~14                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~14                ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~15                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~15                ; out0             ;
+; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~16                ; |CU|ip:inst|lpm_add_sub0:inst2|lpm_add_sub:lpm_add_sub_component|add_sub_bqh:auto_generated|op_1~16                ; out0             ;
++--------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+------------------+
+
+
++---------------------+
+; Simulator INI Usage ;
++--------+------------+
+; Option ; Usage      ;
++--------+------------+
+
+
++--------------------+
+; Simulator Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus II Simulator
+    Info: Version 9.1 Build 222 10/21/2009 SJ Web Edition
+    Info: Processing started: Tue Oct 21 17:34:34 2025
+Info: Command: quartus_sim --read_settings_files=on --write_settings_files=off COMMANDS -c CU
+Info: Using vector source file "D:/Quartus/quartus/COMMANDS/CU.vwf"
+Warning: Ignored node in vector source file. Can't find corresponding node name "data_test[5]" in design.
+Warning: Ignored node in vector source file. Can't find corresponding node name "data_test[4]" in design.
+Warning: Ignored node in vector source file. Can't find corresponding node name "data_test[3]" in design.
+Warning: Ignored node in vector source file. Can't find corresponding node name "data_test[2]" in design.
+Warning: Ignored node in vector source file. Can't find corresponding node name "data_test[1]" in design.
+Warning: Ignored node in vector source file. Can't find corresponding node name "data_test[0]" in design.
+Info: Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info: Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Warning: Found clock-sensitive change during active clock edge at time 30.0 ns on register "|CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]"
+Warning: Found clock-sensitive change during active clock edge at time 30.0 ns on register "|CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]"
+Warning: Found clock-sensitive change during active clock edge at time 30.0 ns on register "|CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[3]"
+Warning: Found clock-sensitive change during active clock edge at time 30.0 ns on register "|CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[2]"
+Warning: Found clock-sensitive change during active clock edge at time 30.0 ns on register "|CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]"
+Warning: Found clock-sensitive change during active clock edge at time 30.0 ns on register "|CU|ir:inst8|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]"
+Warning: Found clock-sensitive change during active clock edge at time 70.0 ns on register "|CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]"
+Warning: Found clock-sensitive change during active clock edge at time 70.0 ns on register "|CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]"
+Warning: Found clock-sensitive change during active clock edge at time 70.0 ns on register "|CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[3]"
+Warning: Found clock-sensitive change during active clock edge at time 70.0 ns on register "|CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[2]"
+Warning: Found clock-sensitive change during active clock edge at time 70.0 ns on register "|CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]"
+Warning: Found clock-sensitive change during active clock edge at time 70.0 ns on register "|CU|ir:inst10|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]"
+Warning: Found clock-sensitive change during active clock edge at time 110.0 ns on register "|CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]"
+Warning: Found clock-sensitive change during active clock edge at time 110.0 ns on register "|CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]"
+Warning: Found clock-sensitive change during active clock edge at time 110.0 ns on register "|CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[3]"
+Warning: Found clock-sensitive change during active clock edge at time 110.0 ns on register "|CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[2]"
+Warning: Found clock-sensitive change during active clock edge at time 110.0 ns on register "|CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]"
+Warning: Found clock-sensitive change during active clock edge at time 110.0 ns on register "|CU|ir:inst18|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]"
+Warning: Found clock-sensitive change during active clock edge at time 130.0 ns on register "|CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[9]"
+Warning: Found clock-sensitive change during active clock edge at time 130.0 ns on register "|CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[8]"
+Warning: Found clock-sensitive change during active clock edge at time 130.0 ns on register "|CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[7]"
+Warning: Found clock-sensitive change during active clock edge at time 130.0 ns on register "|CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[6]"
+Warning: Found clock-sensitive change during active clock edge at time 130.0 ns on register "|CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[5]"
+Warning: Found clock-sensitive change during active clock edge at time 130.0 ns on register "|CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[4]"
+Warning: Found clock-sensitive change during active clock edge at time 130.0 ns on register "|CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[3]"
+Warning: Found clock-sensitive change during active clock edge at time 130.0 ns on register "|CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[2]"
+Warning: Found clock-sensitive change during active clock edge at time 130.0 ns on register "|CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[1]"
+Warning: Found clock-sensitive change during active clock edge at time 130.0 ns on register "|CU|ar:inst12|lpm_dff0:inst|lpm_ff:lpm_ff_component|dffs[0]"
+Warning: Found clock-sensitive change during active clock edge at time 150.0 ns on register "|CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[5]"
+Warning: Found clock-sensitive change during active clock edge at time 150.0 ns on register "|CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[4]"
+Warning: Found clock-sensitive change during active clock edge at time 150.0 ns on register "|CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[3]"
+Warning: Found clock-sensitive change during active clock edge at time 150.0 ns on register "|CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[2]"
+Warning: Found clock-sensitive change during active clock edge at time 150.0 ns on register "|CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[1]"
+Warning: Found clock-sensitive change during active clock edge at time 150.0 ns on register "|CU|dr:inst13|lpm_dff2:inst|lpm_ff:lpm_ff_component|dffs[0]"
+Info: Simulation partitioned into 1 sub-simulations
+Info: Simulation coverage is      50.20 %
+Info: Number of transitions in simulation is 2615
+Info: Quartus II Simulator was successful. 0 errors, 40 warnings
+    Info: Peak virtual memory: 151 megabytes
+    Info: Processing ended: Tue Oct 21 17:34:35 2025
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:00
+
+

@@ -1,0 +1,46 @@
+--------------------------------------------------------------------------------------
+Timing Analyzer Summary
+--------------------------------------------------------------------------------------
+
+Type           : Worst-case tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 23.565 ns
+From           : ALU:inst4|lpm_add_sub4:inst6|lpm_add_sub:lpm_add_sub_component|add_sub_91k:auto_generated|pipeline_dffe[5]
+To             : data[5]
+From Clock     : clk
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Clock Setup: 'clk'
+Slack          : N/A
+Required Time  : None
+Actual Time    : 63.55 MHz ( period = 15.735 ns )
+From           : RAM:inst|lpm_ram_dq0:inst1|altsyncram:altsyncram_component|altsyncram_nkc1:auto_generated|ram_block1a0~porta_address_reg6
+To             : ALU:inst4|lpm_dff2:inst8|lpm_ff:lpm_ff_component|dffs[2]
+From Clock     : clk
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Clock Hold: 'clk'
+Slack          : Not operational: Clock Skew > Data Delay
+Required Time  : None
+Actual Time    : N/A
+From           : ALU:inst4|lpm_counter8:inst25|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|safe_q[3]
+To             : ALU:inst4|lpm_mult1:inst5|lpm_mult:lpm_mult_component|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[0]|add_sub_7bi:auto_generated|pipeline_dffe[4]
+From Clock     : clk
+To Clock       : clk
+Failed Paths   : 6658
+
+Type           : Total number of failed paths
+Slack          : 
+Required Time  : 
+Actual Time    : 
+From           : 
+To             : 
+From Clock     : 
+To Clock       : 
+Failed Paths   : 6658
+
+--------------------------------------------------------------------------------------
+

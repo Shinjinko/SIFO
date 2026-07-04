@@ -1,0 +1,5 @@
+|DELAY
+clk => ~NO_FANOUT~
+read => ~NO_FANOUT~
+
+

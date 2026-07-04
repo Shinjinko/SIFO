@@ -1,0 +1,15 @@
+Analysis & Synthesis Status : Successful - Fri Sep 12 17:50:37 2025
+Quartus II Version : 9.1 Build 222 10/21/2009 SJ Web Edition
+Revision Name : BUFFER
+Top-level Entity Name : buffer
+Family : Stratix II
+Logic utilization : N/A
+    Combinational ALUTs : 2
+    Dedicated logic registers : 1
+Total registers : 1
+Total pins : 12
+Total virtual pins : 0
+Total block memory bits : 16
+DSP block 9-bit elements : 0
+Total PLLs : 0
+Total DLLs : 0

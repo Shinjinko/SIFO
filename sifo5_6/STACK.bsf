@@ -1,0 +1,99 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.1"))
+(symbol
+	(rect 16 16 256 208)
+	(text "STACK" (rect 5 0 46 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 176 25 188)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "clk" (rect 0 0 15 14)(font "Arial" (font_size 8)))
+		(text "clk" (rect 21 27 36 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32)(line_width 1))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "command[7..0]" (rect 0 0 82 14)(font "Arial" (font_size 8)))
+		(text "command[7..0]" (rect 21 43 103 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 240 32)
+		(output)
+		(text "ST_POINTER[3..0]" (rect 0 0 100 14)(font "Arial" (font_size 8)))
+		(text "ST_POINTER[3..0]" (rect 119 27 219 41)(font "Arial" (font_size 8)))
+		(line (pt 240 32)(pt 224 32)(line_width 3))
+	)
+	(port
+		(pt 240 48)
+		(output)
+		(text "ST_OVERFLOW" (rect 0 0 92 14)(font "Arial" (font_size 8)))
+		(text "ST_OVERFLOW" (rect 127 43 219 57)(font "Arial" (font_size 8)))
+		(line (pt 240 48)(pt 224 48)(line_width 1))
+	)
+	(port
+		(pt 240 64)
+		(output)
+		(text "ST_REG_1[8..0]" (rect 0 0 89 14)(font "Arial" (font_size 8)))
+		(text "ST_REG_1[8..0]" (rect 130 59 219 73)(font "Arial" (font_size 8)))
+		(line (pt 240 64)(pt 224 64)(line_width 3))
+	)
+	(port
+		(pt 240 80)
+		(output)
+		(text "ST_REG_2[8..0]" (rect 0 0 89 14)(font "Arial" (font_size 8)))
+		(text "ST_REG_2[8..0]" (rect 130 75 219 89)(font "Arial" (font_size 8)))
+		(line (pt 240 80)(pt 224 80)(line_width 3))
+	)
+	(port
+		(pt 240 96)
+		(output)
+		(text "ST_REG_3[8..0]" (rect 0 0 89 14)(font "Arial" (font_size 8)))
+		(text "ST_REG_3[8..0]" (rect 130 91 219 105)(font "Arial" (font_size 8)))
+		(line (pt 240 96)(pt 224 96)(line_width 3))
+	)
+	(port
+		(pt 240 112)
+		(output)
+		(text "ST_REG_4[8..0]" (rect 0 0 89 14)(font "Arial" (font_size 8)))
+		(text "ST_REG_4[8..0]" (rect 130 107 219 121)(font "Arial" (font_size 8)))
+		(line (pt 240 112)(pt 224 112)(line_width 3))
+	)
+	(port
+		(pt 240 128)
+		(output)
+		(text "ST_REG_5[8..0]" (rect 0 0 89 14)(font "Arial" (font_size 8)))
+		(text "ST_REG_5[8..0]" (rect 130 123 219 137)(font "Arial" (font_size 8)))
+		(line (pt 240 128)(pt 224 128)(line_width 3))
+	)
+	(port
+		(pt 240 144)
+		(bidir)
+		(text "io_data[8..0]" (rect 0 0 69 14)(font "Arial" (font_size 8)))
+		(text "io_data[8..0]" (rect 150 139 219 153)(font "Arial" (font_size 8)))
+		(line (pt 240 144)(pt 224 144)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 224 176)(line_width 1))
+	)
+)
