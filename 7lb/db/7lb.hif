@@ -1,0 +1,5607 @@
+Quartus II
+Version 9.1 Build 222 10/21/2009 SJ Web Edition
+7
+3500
+OFF
+OFF
+OFF
+ON
+ON
+ON
+FV_OFF
+Level2
+0
+0
+VRSM_ON
+VHSM_ON
+0
+-- Start Library Paths --
+-- End Library Paths --
+-- Start VHDL Libraries --
+-- End VHDL Libraries --
+# entity
+decode_d9f
+# storage
+db|7lb.(4).cnf
+db|7lb.(4).cnf
+# case_insensitive
+# source_file
+db|decode_d9f.tdf
+ae4c9e7ff689da4d20fd832fe69c6
+7
+# used_port {
+eq9
+-1
+3
+eq8
+-1
+3
+eq7
+-1
+3
+eq6
+-1
+3
+eq5
+-1
+3
+eq4
+-1
+3
+eq31
+-1
+3
+eq30
+-1
+3
+eq3
+-1
+3
+eq29
+-1
+3
+eq28
+-1
+3
+eq27
+-1
+3
+eq26
+-1
+3
+eq25
+-1
+3
+eq24
+-1
+3
+eq23
+-1
+3
+eq22
+-1
+3
+eq21
+-1
+3
+eq20
+-1
+3
+eq2
+-1
+3
+eq19
+-1
+3
+eq18
+-1
+3
+eq17
+-1
+3
+eq16
+-1
+3
+eq15
+-1
+3
+eq14
+-1
+3
+eq13
+-1
+3
+eq12
+-1
+3
+eq11
+-1
+3
+eq10
+-1
+3
+eq1
+-1
+3
+eq0
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+ARBITER:inst2|lpm_decode0:inst1|lpm_decode:lpm_decode_component|decode_d9f:auto_generated
+lpm_decode0:inst23|lpm_decode:lpm_decode_component|decode_d9f:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_divide_8qr
+# storage
+db|7lb.(7).cnf
+db|7lb.(7).cnf
+# case_insensitive
+# source_file
+db|lpm_divide_8qr.tdf
+7d534aa5add88af39bcce037803b48
+7
+# used_port {
+remain4
+-1
+3
+remain3
+-1
+3
+remain2
+-1
+3
+remain1
+-1
+3
+remain0
+-1
+3
+quotient4
+-1
+3
+quotient3
+-1
+3
+quotient2
+-1
+3
+quotient1
+-1
+3
+quotient0
+-1
+3
+numer4
+-1
+3
+numer3
+-1
+3
+numer2
+-1
+3
+numer1
+-1
+3
+numer0
+-1
+3
+denom4
+-1
+3
+denom3
+-1
+3
+denom2
+-1
+3
+denom1
+-1
+3
+denom0
+-1
+3
+clock
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+sign_div_unsign_m5i
+# storage
+db|7lb.(8).cnf
+db|7lb.(8).cnf
+# case_insensitive
+# source_file
+db|sign_div_unsign_m5i.tdf
+a2d529456b2f947edc18584bff201d22
+7
+# used_port {
+remainder4
+-1
+3
+remainder3
+-1
+3
+remainder2
+-1
+3
+remainder1
+-1
+3
+remainder0
+-1
+3
+quotient4
+-1
+3
+quotient3
+-1
+3
+quotient2
+-1
+3
+quotient1
+-1
+3
+quotient0
+-1
+3
+numerator4
+-1
+3
+numerator3
+-1
+3
+numerator2
+-1
+3
+numerator1
+-1
+3
+numerator0
+-1
+3
+denominator4
+-1
+3
+denominator3
+-1
+3
+denominator2
+-1
+3
+denominator1
+-1
+3
+denominator0
+-1
+3
+clock
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+alt_u_div_3if
+# storage
+db|7lb.(9).cnf
+db|7lb.(9).cnf
+# case_insensitive
+# source_file
+db|alt_u_div_3if.tdf
+df56d0199e6f2457d33ef0c5a6bf9a71
+7
+# used_port {
+remainder4
+-1
+3
+remainder3
+-1
+3
+remainder2
+-1
+3
+remainder1
+-1
+3
+remainder0
+-1
+3
+quotient4
+-1
+3
+quotient3
+-1
+3
+quotient2
+-1
+3
+quotient1
+-1
+3
+quotient0
+-1
+3
+numerator4
+-1
+3
+numerator3
+-1
+3
+numerator2
+-1
+3
+numerator1
+-1
+3
+numerator0
+-1
+3
+denominator4
+-1
+3
+denominator3
+-1
+3
+denominator2
+-1
+3
+denominator1
+-1
+3
+denominator0
+-1
+3
+clock
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+cntr_rlh
+# storage
+db|7lb.(14).cnf
+db|7lb.(14).cnf
+# case_insensitive
+# source_file
+db|cntr_rlh.tdf
+8ebcebe0f15dd11ffba464924b279d6
+7
+# used_port {
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_bustri0
+# storage
+db|7lb.(20).cnf
+db|7lb.(20).cnf
+# case_insensitive
+# source_file
+lpm_bustri0.tdf
+b9b17fb1bc8b1d42790d02dbef530
+7
+# used_port {
+tridata7
+-1
+3
+tridata6
+-1
+3
+tridata5
+-1
+3
+tridata4
+-1
+3
+tridata3
+-1
+3
+tridata2
+-1
+3
+tridata1
+-1
+3
+tridata0
+-1
+3
+enabledt
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_bustri.inc
+e542f5adf6af653bd181242b9785544
+}
+# hierarchies {
+MASTER:inst7|lpm_bustri0:inst5
+MASTER:inst7|lpm_bustri0:inst
+MASTER:inst17|lpm_bustri0:inst5
+MASTER:inst17|lpm_bustri0:inst
+MASTER:inst4|lpm_bustri0:inst5
+MASTER:inst4|lpm_bustri0:inst
+MASTER:inst|lpm_bustri0:inst5
+MASTER:inst|lpm_bustri0:inst
+}
+# macro_sequence
+
+# end
+# entity
+lpm_bustri1
+# storage
+db|7lb.(22).cnf
+db|7lb.(22).cnf
+# case_insensitive
+# source_file
+lpm_bustri1.tdf
+59a5af311f6e4e9abe848b67f7b779bc
+7
+# used_port {
+tridata7
+-1
+3
+tridata6
+-1
+3
+tridata5
+-1
+3
+tridata4
+-1
+3
+tridata3
+-1
+3
+tridata2
+-1
+3
+tridata1
+-1
+3
+tridata0
+-1
+3
+enabledt
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_bustri.inc
+e542f5adf6af653bd181242b9785544
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant5
+# storage
+db|7lb.(25).cnf
+db|7lb.(25).cnf
+# case_insensitive
+# source_file
+lpm_constant5.tdf
+d7c24fe706f1e2748b5e3750e9caf
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# hierarchies {
+lpm_constant5:inst8
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant7
+# storage
+db|7lb.(29).cnf
+db|7lb.(29).cnf
+# case_insensitive
+# source_file
+lpm_constant7.tdf
+d3c0353c6c65c344b9786e1e2269989b
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# hierarchies {
+lpm_constant7:inst10
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant6
+# storage
+db|7lb.(33).cnf
+db|7lb.(33).cnf
+# case_insensitive
+# source_file
+lpm_constant6.tdf
+1eb3580deca92ce5f29f6a819d1f7
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# hierarchies {
+lpm_constant6:inst9
+}
+# macro_sequence
+
+# end
+# entity
+lpm_dff1
+# storage
+db|7lb.(42).cnf
+db|7lb.(42).cnf
+# case_insensitive
+# source_file
+lpm_dff1.tdf
+fd63d439a9dcc0c7c370577810cb1733
+7
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+}
+# include_file {
+lpm_ff.inc
+5b1f18ec4f969a147b22e8c42bf962ac
+}
+# hierarchies {
+SLAVE:inst5|lpm_dff1:inst
+SLAVE:inst6|lpm_dff1:inst
+SLAVE:inst18|lpm_dff1:inst
+SLAVE:inst16|lpm_dff1:inst
+SLAVE:inst20|lpm_dff1:inst
+}
+# macro_sequence
+
+# end
+# entity
+decode_8bf
+# storage
+db|7lb.(46).cnf
+db|7lb.(46).cnf
+# case_insensitive
+# source_file
+db|decode_8bf.tdf
+c655cdac281196b945f79b55c8fb8c
+7
+# used_port {
+eq99
+-1
+3
+eq98
+-1
+3
+eq97
+-1
+3
+eq96
+-1
+3
+eq95
+-1
+3
+eq94
+-1
+3
+eq93
+-1
+3
+eq92
+-1
+3
+eq91
+-1
+3
+eq90
+-1
+3
+eq9
+-1
+3
+eq89
+-1
+3
+eq88
+-1
+3
+eq87
+-1
+3
+eq86
+-1
+3
+eq85
+-1
+3
+eq84
+-1
+3
+eq83
+-1
+3
+eq82
+-1
+3
+eq81
+-1
+3
+eq80
+-1
+3
+eq8
+-1
+3
+eq79
+-1
+3
+eq78
+-1
+3
+eq77
+-1
+3
+eq76
+-1
+3
+eq75
+-1
+3
+eq74
+-1
+3
+eq73
+-1
+3
+eq72
+-1
+3
+eq71
+-1
+3
+eq70
+-1
+3
+eq7
+-1
+3
+eq69
+-1
+3
+eq68
+-1
+3
+eq67
+-1
+3
+eq66
+-1
+3
+eq65
+-1
+3
+eq64
+-1
+3
+eq63
+-1
+3
+eq62
+-1
+3
+eq61
+-1
+3
+eq60
+-1
+3
+eq6
+-1
+3
+eq59
+-1
+3
+eq58
+-1
+3
+eq57
+-1
+3
+eq56
+-1
+3
+eq55
+-1
+3
+eq54
+-1
+3
+eq53
+-1
+3
+eq52
+-1
+3
+eq51
+-1
+3
+eq50
+-1
+3
+eq5
+-1
+3
+eq49
+-1
+3
+eq48
+-1
+3
+eq47
+-1
+3
+eq46
+-1
+3
+eq45
+-1
+3
+eq44
+-1
+3
+eq43
+-1
+3
+eq42
+-1
+3
+eq41
+-1
+3
+eq40
+-1
+3
+eq4
+-1
+3
+eq39
+-1
+3
+eq38
+-1
+3
+eq37
+-1
+3
+eq36
+-1
+3
+eq35
+-1
+3
+eq34
+-1
+3
+eq33
+-1
+3
+eq32
+-1
+3
+eq31
+-1
+3
+eq30
+-1
+3
+eq3
+-1
+3
+eq29
+-1
+3
+eq28
+-1
+3
+eq27
+-1
+3
+eq26
+-1
+3
+eq255
+-1
+3
+eq254
+-1
+3
+eq253
+-1
+3
+eq252
+-1
+3
+eq251
+-1
+3
+eq250
+-1
+3
+eq25
+-1
+3
+eq249
+-1
+3
+eq248
+-1
+3
+eq247
+-1
+3
+eq246
+-1
+3
+eq245
+-1
+3
+eq244
+-1
+3
+eq243
+-1
+3
+eq242
+-1
+3
+eq241
+-1
+3
+eq240
+-1
+3
+eq24
+-1
+3
+eq239
+-1
+3
+eq238
+-1
+3
+eq237
+-1
+3
+eq236
+-1
+3
+eq235
+-1
+3
+eq234
+-1
+3
+eq233
+-1
+3
+eq232
+-1
+3
+eq231
+-1
+3
+eq230
+-1
+3
+eq23
+-1
+3
+eq229
+-1
+3
+eq228
+-1
+3
+eq227
+-1
+3
+eq226
+-1
+3
+eq225
+-1
+3
+eq224
+-1
+3
+eq223
+-1
+3
+eq222
+-1
+3
+eq221
+-1
+3
+eq220
+-1
+3
+eq22
+-1
+3
+eq219
+-1
+3
+eq218
+-1
+3
+eq217
+-1
+3
+eq216
+-1
+3
+eq215
+-1
+3
+eq214
+-1
+3
+eq213
+-1
+3
+eq212
+-1
+3
+eq211
+-1
+3
+eq210
+-1
+3
+eq21
+-1
+3
+eq209
+-1
+3
+eq208
+-1
+3
+eq207
+-1
+3
+eq206
+-1
+3
+eq205
+-1
+3
+eq204
+-1
+3
+eq203
+-1
+3
+eq202
+-1
+3
+eq201
+-1
+3
+eq200
+-1
+3
+eq20
+-1
+3
+eq2
+-1
+3
+eq199
+-1
+3
+eq198
+-1
+3
+eq197
+-1
+3
+eq196
+-1
+3
+eq195
+-1
+3
+eq194
+-1
+3
+eq193
+-1
+3
+eq192
+-1
+3
+eq191
+-1
+3
+eq190
+-1
+3
+eq19
+-1
+3
+eq189
+-1
+3
+eq188
+-1
+3
+eq187
+-1
+3
+eq186
+-1
+3
+eq185
+-1
+3
+eq184
+-1
+3
+eq183
+-1
+3
+eq182
+-1
+3
+eq181
+-1
+3
+eq180
+-1
+3
+eq18
+-1
+3
+eq179
+-1
+3
+eq178
+-1
+3
+eq177
+-1
+3
+eq176
+-1
+3
+eq175
+-1
+3
+eq174
+-1
+3
+eq173
+-1
+3
+eq172
+-1
+3
+eq171
+-1
+3
+eq170
+-1
+3
+eq17
+-1
+3
+eq169
+-1
+3
+eq168
+-1
+3
+eq167
+-1
+3
+eq166
+-1
+3
+eq165
+-1
+3
+eq164
+-1
+3
+eq163
+-1
+3
+eq162
+-1
+3
+eq161
+-1
+3
+eq160
+-1
+3
+eq16
+-1
+3
+eq159
+-1
+3
+eq158
+-1
+3
+eq157
+-1
+3
+eq156
+-1
+3
+eq155
+-1
+3
+eq154
+-1
+3
+eq153
+-1
+3
+eq152
+-1
+3
+eq151
+-1
+3
+eq150
+-1
+3
+eq15
+-1
+3
+eq149
+-1
+3
+eq148
+-1
+3
+eq147
+-1
+3
+eq146
+-1
+3
+eq145
+-1
+3
+eq144
+-1
+3
+eq143
+-1
+3
+eq142
+-1
+3
+eq141
+-1
+3
+eq140
+-1
+3
+eq14
+-1
+3
+eq139
+-1
+3
+eq138
+-1
+3
+eq137
+-1
+3
+eq136
+-1
+3
+eq135
+-1
+3
+eq134
+-1
+3
+eq133
+-1
+3
+eq132
+-1
+3
+eq131
+-1
+3
+eq130
+-1
+3
+eq13
+-1
+3
+eq129
+-1
+3
+eq128
+-1
+3
+eq127
+-1
+3
+eq126
+-1
+3
+eq125
+-1
+3
+eq124
+-1
+3
+eq123
+-1
+3
+eq122
+-1
+3
+eq121
+-1
+3
+eq120
+-1
+3
+eq12
+-1
+3
+eq119
+-1
+3
+eq118
+-1
+3
+eq117
+-1
+3
+eq116
+-1
+3
+eq115
+-1
+3
+eq114
+-1
+3
+eq113
+-1
+3
+eq112
+-1
+3
+eq111
+-1
+3
+eq110
+-1
+3
+eq11
+-1
+3
+eq109
+-1
+3
+eq108
+-1
+3
+eq107
+-1
+3
+eq106
+-1
+3
+eq105
+-1
+3
+eq104
+-1
+3
+eq103
+-1
+3
+eq102
+-1
+3
+eq101
+-1
+3
+eq100
+-1
+3
+eq10
+-1
+3
+eq1
+-1
+3
+eq0
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+MASTER:inst7|lpm_decode6:inst18|lpm_decode:lpm_decode_component|decode_8bf:auto_generated
+MASTER:inst17|lpm_decode6:inst18|lpm_decode:lpm_decode_component|decode_8bf:auto_generated
+MASTER:inst4|lpm_decode6:inst18|lpm_decode:lpm_decode_component|decode_8bf:auto_generated
+MASTER:inst|lpm_decode6:inst18|lpm_decode:lpm_decode_component|decode_8bf:auto_generated
+lpm_decode7:inst1|lpm_decode:lpm_decode_component|decode_8bf:auto_generated
+SLAVE:inst5|lpm_decode5:inst2|lpm_decode:lpm_decode_component|decode_8bf:auto_generated
+SLAVE:inst6|lpm_decode5:inst2|lpm_decode:lpm_decode_component|decode_8bf:auto_generated
+SLAVE:inst18|lpm_decode5:inst2|lpm_decode:lpm_decode_component|decode_8bf:auto_generated
+SLAVE:inst16|lpm_decode5:inst2|lpm_decode:lpm_decode_component|decode_8bf:auto_generated
+SLAVE:inst20|lpm_decode5:inst2|lpm_decode:lpm_decode_component|decode_8bf:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+cntr_q3i
+# storage
+db|7lb.(49).cnf
+db|7lb.(49).cnf
+# case_insensitive
+# source_file
+db|cntr_q3i.tdf
+63f6d346b729f7db51f25de6581571
+7
+# used_port {
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+aclr
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare1
+# storage
+db|7lb.(50).cnf
+db|7lb.(50).cnf
+# case_insensitive
+# source_file
+lpm_compare1.tdf
+7d30b6526d9aadcef66e7eb78bd4fc6
+7
+# used_port {
+datab7
+-1
+3
+datab6
+-1
+3
+datab5
+-1
+3
+datab4
+-1
+3
+datab3
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# include_file {
+lpm_compare.inc
+bbd3e8c93afb7320934629e5fb11566
+}
+# hierarchies {
+SLAVE:inst5|lpm_compare1:inst9
+SLAVE:inst6|lpm_compare1:inst9
+SLAVE:inst18|lpm_compare1:inst9
+SLAVE:inst16|lpm_compare1:inst9
+SLAVE:inst20|lpm_compare1:inst9
+}
+# macro_sequence
+
+# end
+# entity
+cmpr_fig
+# storage
+db|7lb.(52).cnf
+db|7lb.(52).cnf
+# case_insensitive
+# source_file
+db|cmpr_fig.tdf
+fa6b9aab13e7f65bce80db92fb1eec1d
+7
+# used_port {
+datab7
+-1
+3
+datab6
+-1
+3
+datab5
+-1
+3
+datab4
+-1
+3
+datab3
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# hierarchies {
+SLAVE:inst5|lpm_compare1:inst9|lpm_compare:lpm_compare_component|cmpr_fig:auto_generated
+SLAVE:inst6|lpm_compare1:inst9|lpm_compare:lpm_compare_component|cmpr_fig:auto_generated
+SLAVE:inst18|lpm_compare1:inst9|lpm_compare:lpm_compare_component|cmpr_fig:auto_generated
+SLAVE:inst16|lpm_compare1:inst9|lpm_compare:lpm_compare_component|cmpr_fig:auto_generated
+SLAVE:inst20|lpm_compare1:inst9|lpm_compare:lpm_compare_component|cmpr_fig:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+decode_e9f
+# storage
+db|7lb.(10).cnf
+db|7lb.(10).cnf
+# case_insensitive
+# source_file
+db|decode_e9f.tdf
+bed94a1668438da690492b9e30eb1f79
+7
+# used_port {
+eq9
+-1
+3
+eq8
+-1
+3
+eq7
+-1
+3
+eq6
+-1
+3
+eq5
+-1
+3
+eq4
+-1
+3
+eq3
+-1
+3
+eq2
+-1
+3
+eq15
+-1
+3
+eq14
+-1
+3
+eq13
+-1
+3
+eq12
+-1
+3
+eq11
+-1
+3
+eq10
+-1
+3
+eq1
+-1
+3
+eq0
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_divide_6qr
+# storage
+db|7lb.(17).cnf
+db|7lb.(17).cnf
+# case_insensitive
+# source_file
+db|lpm_divide_6qr.tdf
+79bdf8a432997787ee96e756433f43
+7
+# used_port {
+remain3
+-1
+3
+remain2
+-1
+3
+remain1
+-1
+3
+remain0
+-1
+3
+quotient3
+-1
+3
+quotient2
+-1
+3
+quotient1
+-1
+3
+quotient0
+-1
+3
+numer3
+-1
+3
+numer2
+-1
+3
+numer1
+-1
+3
+numer0
+-1
+3
+denom3
+-1
+3
+denom2
+-1
+3
+denom1
+-1
+3
+denom0
+-1
+3
+clock
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+sign_div_unsign_k5i
+# storage
+db|7lb.(53).cnf
+db|7lb.(53).cnf
+# case_insensitive
+# source_file
+db|sign_div_unsign_k5i.tdf
+faa913d353cb35e035361f25daee2616
+7
+# used_port {
+remainder3
+-1
+3
+remainder2
+-1
+3
+remainder1
+-1
+3
+remainder0
+-1
+3
+quotient3
+-1
+3
+quotient2
+-1
+3
+quotient1
+-1
+3
+quotient0
+-1
+3
+numerator3
+-1
+3
+numerator2
+-1
+3
+numerator1
+-1
+3
+numerator0
+-1
+3
+denominator3
+-1
+3
+denominator2
+-1
+3
+denominator1
+-1
+3
+denominator0
+-1
+3
+clock
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+alt_u_div_vhf
+# storage
+db|7lb.(54).cnf
+db|7lb.(54).cnf
+# case_insensitive
+# source_file
+db|alt_u_div_vhf.tdf
+5a6836c85b533c1ed1eaff3c18ab1c4
+7
+# used_port {
+remainder3
+-1
+3
+remainder2
+-1
+3
+remainder1
+-1
+3
+remainder0
+-1
+3
+quotient3
+-1
+3
+quotient2
+-1
+3
+quotient1
+-1
+3
+quotient0
+-1
+3
+numerator3
+-1
+3
+numerator2
+-1
+3
+numerator1
+-1
+3
+numerator0
+-1
+3
+denominator3
+-1
+3
+denominator2
+-1
+3
+denominator1
+-1
+3
+denominator0
+-1
+3
+clock
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+cntr_qlh
+# storage
+db|7lb.(59).cnf
+db|7lb.(59).cnf
+# case_insensitive
+# source_file
+db|cntr_qlh.tdf
+d96828a0e2cc93c083c38329671e8e38
+7
+# used_port {
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_divide0
+# storage
+db|7lb.(55).cnf
+db|7lb.(55).cnf
+# case_insensitive
+# source_file
+lpm_divide0.tdf
+bff8945f8fe740bf427c7a3cdae910f4
+7
+# used_port {
+remain4
+-1
+3
+remain3
+-1
+3
+remain2
+-1
+3
+remain1
+-1
+3
+remain0
+-1
+3
+quotient4
+-1
+3
+quotient3
+-1
+3
+quotient2
+-1
+3
+quotient1
+-1
+3
+quotient0
+-1
+3
+numer4
+-1
+3
+numer3
+-1
+3
+numer2
+-1
+3
+numer1
+-1
+3
+numer0
+-1
+3
+denom4
+-1
+3
+denom3
+-1
+3
+denom2
+-1
+3
+denom1
+-1
+3
+denom0
+-1
+3
+clock
+-1
+3
+}
+# include_file {
+lpm_divide.inc
+62149a36a0677680755635bcc6cb7394
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode0
+# storage
+db|7lb.(57).cnf
+db|7lb.(57).cnf
+# case_insensitive
+# source_file
+lpm_decode0.tdf
+e4792161bd89ed538b81d6a031a2ff4
+7
+# used_port {
+eq17
+-1
+3
+eq0
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter0
+# storage
+db|7lb.(62).cnf
+db|7lb.(62).cnf
+# case_insensitive
+# source_file
+lpm_counter0.tdf
+7cbacceeab13a277add6a7c980b34580
+7
+# used_port {
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+aclr
+-1
+3
+}
+# include_file {
+lpm_counter.inc
+c5cfeeabc5f2ab60b3453f6abbc42b41
+}
+# hierarchies {
+ARBITER:inst2|lpm_counter0:inst
+lpm_counter0:inst27
+}
+# macro_sequence
+
+# end
+# entity
+cntr_t3i
+# storage
+db|7lb.(65).cnf
+db|7lb.(65).cnf
+# case_insensitive
+# source_file
+db|cntr_t3i.tdf
+c25226a942d7ba939ce5f17fc3d2c22e
+7
+# used_port {
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+aclr
+-1
+3
+}
+# hierarchies {
+ARBITER:inst2|lpm_counter0:inst|lpm_counter:lpm_counter_component|cntr_t3i:auto_generated
+lpm_counter0:inst27|lpm_counter:lpm_counter_component|cntr_t3i:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant0
+# storage
+db|7lb.(66).cnf
+db|7lb.(66).cnf
+# case_insensitive
+# source_file
+lpm_constant0.tdf
+c07e285c50f7608ddf35591c6bf8b
+7
+# used_port {
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode2
+# storage
+db|7lb.(67).cnf
+db|7lb.(67).cnf
+# case_insensitive
+# source_file
+lpm_decode2.tdf
+aaf9642c66745639eeb363ac5accd4bc
+7
+# used_port {
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode1
+# storage
+db|7lb.(2).cnf
+db|7lb.(2).cnf
+# case_insensitive
+# source_file
+lpm_decode1.tdf
+92eccabfb32d4ddae662823ad177b168
+7
+# used_port {
+eq3
+-1
+3
+eq2
+-1
+3
+eq1
+-1
+3
+eq0
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter3
+# storage
+db|7lb.(68).cnf
+db|7lb.(68).cnf
+# case_insensitive
+# source_file
+lpm_counter3.tdf
+3cbc45f8435f57be9fac0c76e4bc9c
+7
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+}
+# include_file {
+lpm_counter.inc
+c5cfeeabc5f2ab60b3453f6abbc42b41
+}
+# macro_sequence
+
+# end
+# entity
+cntr_ulh
+# storage
+db|7lb.(70).cnf
+db|7lb.(70).cnf
+# case_insensitive
+# source_file
+db|cntr_ulh.tdf
+f910ebf46bef01a8ec2276e523ea89
+7
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_dff1
+# storage
+db|7lb.(71).cnf
+db|7lb.(71).cnf
+# case_insensitive
+# source_file
+lpm_dff1.tdf
+fd63d439a9dcc0c7c370577810cb1733
+7
+# used_port {
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+}
+# include_file {
+lpm_ff.inc
+5b1f18ec4f969a147b22e8c42bf962ac
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter2
+# storage
+db|7lb.(47).cnf
+db|7lb.(47).cnf
+# case_insensitive
+# source_file
+lpm_counter2.tdf
+229b7c208e34bb127f3c92de7b3ab18
+7
+# used_port {
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+}
+# include_file {
+lpm_counter.inc
+c5cfeeabc5f2ab60b3453f6abbc42b41
+}
+# macro_sequence
+
+# end
+# entity
+cntr_olh
+# storage
+db|7lb.(73).cnf
+db|7lb.(73).cnf
+# case_insensitive
+# source_file
+db|cntr_olh.tdf
+38e5449e493dd67ba109171de84b473
+7
+# used_port {
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_divide0
+# storage
+db|7lb.(74).cnf
+db|7lb.(74).cnf
+# case_insensitive
+# source_file
+lpm_divide0.tdf
+bff8945f8fe740bf427c7a3cdae910f4
+7
+# used_port {
+quotient4
+-1
+3
+quotient3
+-1
+3
+quotient2
+-1
+3
+quotient1
+-1
+3
+quotient0
+-1
+3
+numer4
+-1
+3
+numer3
+-1
+3
+numer2
+-1
+3
+numer1
+-1
+3
+numer0
+-1
+3
+denom4
+-1
+3
+denom3
+-1
+3
+denom2
+-1
+3
+denom1
+-1
+3
+denom0
+-1
+3
+clock
+-1
+3
+}
+# include_file {
+lpm_divide.inc
+62149a36a0677680755635bcc6cb7394
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode0
+# storage
+db|7lb.(19).cnf
+db|7lb.(19).cnf
+# case_insensitive
+# source_file
+lpm_decode0.tdf
+e4792161bd89ed538b81d6a031a2ff4
+7
+# used_port {
+eq17
+-1
+3
+eq15
+-1
+3
+eq11
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# macro_sequence
+
+# end
+# entity
+lpm_bustri3
+# storage
+db|7lb.(23).cnf
+db|7lb.(23).cnf
+# case_insensitive
+# source_file
+lpm_bustri3.tdf
+d6864bad48b27c5229ecc14afbca0af
+7
+# used_port {
+tridata7
+-1
+3
+tridata6
+-1
+3
+tridata5
+-1
+3
+tridata4
+-1
+3
+tridata3
+-1
+3
+tridata2
+-1
+3
+tridata1
+-1
+3
+tridata0
+-1
+3
+enabledt
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_bustri.inc
+e542f5adf6af653bd181242b9785544
+}
+# hierarchies {
+ARBITER:inst2|lpm_bustri3:inst6
+ARBITER:inst2|lpm_bustri3:inst11
+ARBITER:inst2|lpm_bustri3:inst9
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant14
+# storage
+db|7lb.(76).cnf
+db|7lb.(76).cnf
+# case_insensitive
+# source_file
+lpm_constant14.tdf
+d294745e797e2d2885d1abcc99821328
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# hierarchies {
+ARBITER:inst2|lpm_constant14:inst10
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant13
+# storage
+db|7lb.(77).cnf
+db|7lb.(77).cnf
+# case_insensitive
+# source_file
+lpm_constant13.tdf
+5d71a479b73a217f3417fcbd984b626c
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# hierarchies {
+ARBITER:inst2|lpm_constant13:inst5
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode6
+# storage
+db|7lb.(79).cnf
+db|7lb.(79).cnf
+# case_insensitive
+# source_file
+lpm_decode6.tdf
+1add6a6e73a6cc9081f9c519984e87fd
+7
+# used_port {
+eq2
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# hierarchies {
+MASTER:inst7|lpm_decode6:inst18
+MASTER:inst17|lpm_decode6:inst18
+MASTER:inst4|lpm_decode6:inst18
+MASTER:inst|lpm_decode6:inst18
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant15
+# storage
+db|7lb.(83).cnf
+db|7lb.(83).cnf
+# case_insensitive
+# source_file
+lpm_constant15.tdf
+1042cdd57c5f7cb866852c95231bbe2
+7
+# used_port {
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode7
+# storage
+db|7lb.(86).cnf
+db|7lb.(86).cnf
+# case_insensitive
+# source_file
+lpm_decode7.tdf
+ad9cf5a7dea85f768ff66fa70101f7
+7
+# used_port {
+eq1
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# hierarchies {
+lpm_decode7:inst1
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode0
+# storage
+db|7lb.(88).cnf
+db|7lb.(88).cnf
+# case_insensitive
+# source_file
+lpm_decode0.tdf
+e4792161bd89ed538b81d6a031a2ff4
+7
+# used_port {
+eq17
+-1
+3
+eq16
+-1
+3
+eq15
+-1
+3
+eq11
+-1
+3
+eq1
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare2
+# storage
+db|7lb.(89).cnf
+db|7lb.(89).cnf
+# case_insensitive
+# source_file
+lpm_compare2.tdf
+a02aee363ddba80f27949f59288a9f
+7
+# used_port {
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# include_file {
+lpm_compare.inc
+bbd3e8c93afb7320934629e5fb11566
+}
+# macro_sequence
+
+# end
+# entity
+cmpr_m8j
+# storage
+db|7lb.(91).cnf
+db|7lb.(91).cnf
+# case_insensitive
+# source_file
+db|cmpr_m8j.tdf
+88cdbdd7db275f48c77b4432897699
+7
+# used_port {
+datab7
+-1
+3
+datab6
+-1
+3
+datab5
+-1
+3
+datab4
+-1
+3
+datab3
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant16
+# storage
+db|7lb.(92).cnf
+db|7lb.(92).cnf
+# case_insensitive
+# source_file
+lpm_constant16.tdf
+5dcfe18ee31c78e69271ed1ca987c432
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# hierarchies {
+ARBITER:inst2|lpm_constant16:inst2
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode0
+# storage
+db|7lb.(94).cnf
+db|7lb.(94).cnf
+# case_insensitive
+# source_file
+lpm_decode0.tdf
+e4792161bd89ed538b81d6a031a2ff4
+7
+# used_port {
+eq17
+-1
+3
+eq16
+-1
+3
+eq15
+-1
+3
+eq1
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# hierarchies {
+ARBITER:inst2|lpm_decode0:inst1
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode6
+# storage
+db|7lb.(95).cnf
+db|7lb.(95).cnf
+# case_insensitive
+# source_file
+lpm_decode6.tdf
+1add6a6e73a6cc9081f9c519984e87fd
+7
+# used_port {
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode0
+# storage
+db|7lb.(96).cnf
+db|7lb.(96).cnf
+# case_insensitive
+# source_file
+lpm_decode0.tdf
+e4792161bd89ed538b81d6a031a2ff4
+7
+# used_port {
+eq17
+-1
+3
+eq16
+-1
+3
+eq1
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# macro_sequence
+
+# end
+# entity
+ARBITER
+# storage
+db|7lb.(78).cnf
+db|7lb.(78).cnf
+# case_insensitive
+# source_file
+arbiter.bdf
+7f2b32bd34af928aef449aff45e96569
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+ARBITER:inst2
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant17
+# storage
+db|7lb.(97).cnf
+db|7lb.(97).cnf
+# case_insensitive
+# source_file
+lpm_constant17.tdf
+dc4c4d8a942a1fd0fb851e64e84f8e86
+7
+# used_port {
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode5
+# storage
+db|7lb.(44).cnf
+db|7lb.(44).cnf
+# case_insensitive
+# source_file
+lpm_decode5.tdf
+12127693187c4f7bcf9953d9e9c462
+7
+# used_port {
+eq3
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# hierarchies {
+SLAVE:inst5|lpm_decode5:inst2
+SLAVE:inst6|lpm_decode5:inst2
+SLAVE:inst18|lpm_decode5:inst2
+SLAVE:inst16|lpm_decode5:inst2
+SLAVE:inst20|lpm_decode5:inst2
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant4
+# storage
+db|7lb.(85).cnf
+db|7lb.(85).cnf
+# case_insensitive
+# source_file
+lpm_constant4.tdf
+e6c03986a739da6adf5835bb4bf648c0
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant18
+# storage
+db|7lb.(100).cnf
+db|7lb.(100).cnf
+# case_insensitive
+# source_file
+lpm_constant18.tdf
+2a66ece318982cbb900c17a2379fe
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# hierarchies {
+MASTER:inst7|lpm_constant18:inst26
+MASTER:inst17|lpm_constant18:inst26
+MASTER:inst4|lpm_constant18:inst26
+MASTER:inst|lpm_constant18:inst26
+}
+# macro_sequence
+
+# end
+# entity
+lpm_bustri4
+# storage
+db|7lb.(41).cnf
+db|7lb.(41).cnf
+# case_insensitive
+# source_file
+lpm_bustri4.tdf
+fa445f617add59b749f29842802aa755
+7
+# used_port {
+tridata7
+-1
+3
+tridata6
+-1
+3
+tridata5
+-1
+3
+tridata4
+-1
+3
+tridata3
+-1
+3
+tridata2
+-1
+3
+tridata1
+-1
+3
+tridata0
+-1
+3
+enabledt
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_bustri.inc
+e542f5adf6af653bd181242b9785544
+}
+# hierarchies {
+MASTER:inst7|lpm_bustri4:inst17
+MASTER:inst17|lpm_bustri4:inst17
+MASTER:inst4|lpm_bustri4:inst17
+MASTER:inst|lpm_bustri4:inst17
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode7
+# storage
+db|7lb.(81).cnf
+db|7lb.(81).cnf
+# case_insensitive
+# source_file
+lpm_decode7.tdf
+ad9cf5a7dea85f768ff66fa70101f7
+7
+# used_port {
+eq1
+-1
+3
+data7
+-1
+1
+data6
+-1
+1
+data5
+-1
+1
+data4
+-1
+1
+data3
+-1
+1
+data2
+-1
+1
+data1
+-1
+1
+data0
+-1
+1
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# macro_sequence
+
+# end
+# entity
+SLAVE
+# storage
+db|7lb.(101).cnf
+db|7lb.(101).cnf
+# case_insensitive
+# source_file
+slave.bdf
+8aa3ac7b21be31fbd74c91669f1199b
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+SLAVE:inst5
+SLAVE:inst6
+SLAVE:inst18
+SLAVE:inst16
+SLAVE:inst20
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode
+# storage
+db|7lb.(3).cnf
+db|7lb.(3).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_decode.tdf
+bfce37ee9af3768dda7316c867798b
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_DECODES
+256
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+decode_8bf
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+eq2
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+MASTER:inst7|lpm_decode6:inst18|lpm_decode:lpm_decode_component
+MASTER:inst17|lpm_decode6:inst18|lpm_decode:lpm_decode_component
+MASTER:inst4|lpm_decode6:inst18|lpm_decode:lpm_decode_component
+MASTER:inst|lpm_decode6:inst18|lpm_decode:lpm_decode_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_bustri
+# storage
+db|7lb.(5).cnf
+db|7lb.(5).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_bustri.tdf
+9e81b53c45b3aeaef540b95aa6d11233
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+tridata7
+-1
+3
+tridata6
+-1
+3
+tridata5
+-1
+3
+tridata4
+-1
+3
+tridata3
+-1
+3
+tridata2
+-1
+3
+tridata1
+-1
+3
+tridata0
+-1
+3
+enabledt
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+MASTER:inst7|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component
+MASTER:inst7|lpm_bustri0:inst|lpm_bustri:lpm_bustri_component
+MASTER:inst7|lpm_bustri4:inst17|lpm_bustri:lpm_bustri_component
+ARBITER:inst2|lpm_bustri3:inst6|lpm_bustri:lpm_bustri_component
+ARBITER:inst2|lpm_bustri3:inst11|lpm_bustri:lpm_bustri_component
+ARBITER:inst2|lpm_bustri3:inst9|lpm_bustri:lpm_bustri_component
+MASTER:inst17|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component
+MASTER:inst17|lpm_bustri0:inst|lpm_bustri:lpm_bustri_component
+MASTER:inst17|lpm_bustri4:inst17|lpm_bustri:lpm_bustri_component
+MASTER:inst4|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component
+MASTER:inst4|lpm_bustri0:inst|lpm_bustri:lpm_bustri_component
+MASTER:inst4|lpm_bustri4:inst17|lpm_bustri:lpm_bustri_component
+MASTER:inst|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component
+MASTER:inst|lpm_bustri0:inst|lpm_bustri:lpm_bustri_component
+MASTER:inst|lpm_bustri4:inst17|lpm_bustri:lpm_bustri_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|7lb.(6).cnf
+db|7lb.(6).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+3
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+lpm_constant_tf6
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+MASTER:inst7|lpm_constant18:inst26|lpm_constant:lpm_constant_component
+MASTER:inst17|lpm_constant18:inst26|lpm_constant:lpm_constant_component
+MASTER:inst4|lpm_constant18:inst26|lpm_constant:lpm_constant_component
+MASTER:inst|lpm_constant18:inst26|lpm_constant:lpm_constant_component
+lpm_constant11:inst14|lpm_constant:lpm_constant_component
+lpm_constant7:inst10|lpm_constant:lpm_constant_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode
+# storage
+db|7lb.(11).cnf
+db|7lb.(11).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_decode.tdf
+bfce37ee9af3768dda7316c867798b
+7
+# user_parameter {
+LPM_WIDTH
+5
+PARAMETER_UNKNOWN
+USR
+LPM_DECODES
+32
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+decode_d9f
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+eq9
+-1
+3
+eq8
+-1
+3
+eq7
+-1
+3
+eq6
+-1
+3
+eq5
+-1
+3
+eq4
+-1
+3
+eq3
+-1
+3
+eq2
+-1
+3
+eq17
+-1
+3
+eq16
+-1
+3
+eq15
+-1
+3
+eq14
+-1
+3
+eq13
+-1
+3
+eq12
+-1
+3
+eq11
+-1
+3
+eq10
+-1
+3
+eq1
+-1
+3
+eq0
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+ARBITER:inst2|lpm_decode0:inst1|lpm_decode:lpm_decode_component
+lpm_decode0:inst23|lpm_decode:lpm_decode_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter
+# storage
+db|7lb.(12).cnf
+db|7lb.(12).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_counter.tdf
+ea80917e5f6a67b6043b433538e1f4b
+7
+# user_parameter {
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+LPM_WIDTH
+5
+PARAMETER_UNKNOWN
+USR
+LPM_DIRECTION
+UP
+PARAMETER_UNKNOWN
+USR
+LPM_MODULUS
+0
+PARAMETER_UNKNOWN
+DEF
+LPM_AVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_PORT_UPDOWN
+PORT_UNUSED
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+NOT_GATE_PUSH_BACK
+ON
+NOT_GATE_PUSH_BACK
+USR
+CARRY_CNT_EN
+SMART
+PARAMETER_UNKNOWN
+DEF
+LABWIDE_SCLR
+ON
+PARAMETER_UNKNOWN
+DEF
+USE_NEW_VERSION
+TRUE
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+cntr_t3i
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+aclr
+-1
+3
+}
+# hierarchies {
+ARBITER:inst2|lpm_counter0:inst|lpm_counter:lpm_counter_component
+lpm_counter0:inst27|lpm_counter:lpm_counter_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|7lb.(13).cnf
+db|7lb.(13).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+2
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+lpm_constant_uf6
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+ARBITER:inst2|lpm_constant13:inst5|lpm_constant:lpm_constant_component
+lpm_constant10:inst13|lpm_constant:lpm_constant_component
+lpm_constant6:inst9|lpm_constant:lpm_constant_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|7lb.(15).cnf
+db|7lb.(15).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+0
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+lpm_constant_qf6
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+ARBITER:inst2|lpm_constant16:inst2|lpm_constant:lpm_constant_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|7lb.(16).cnf
+db|7lb.(16).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+1
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+lpm_constant_sf6
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+ARBITER:inst2|lpm_constant14:inst10|lpm_constant:lpm_constant_component
+lpm_constant9:inst12|lpm_constant:lpm_constant_component
+lpm_constant5:inst8|lpm_constant:lpm_constant_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode
+# storage
+db|7lb.(18).cnf
+db|7lb.(18).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_decode.tdf
+bfce37ee9af3768dda7316c867798b
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_DECODES
+256
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+decode_8bf
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+eq1
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+lpm_decode7:inst1|lpm_decode:lpm_decode_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|7lb.(24).cnf
+db|7lb.(24).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+100
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+lpm_constant_4g6
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant10
+# storage
+db|7lb.(26).cnf
+db|7lb.(26).cnf
+# case_insensitive
+# source_file
+lpm_constant10.tdf
+1997cee15c97a58971aa2ac9c1be8cab
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# hierarchies {
+lpm_constant10:inst13
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant11
+# storage
+db|7lb.(27).cnf
+db|7lb.(27).cnf
+# case_insensitive
+# source_file
+lpm_constant11.tdf
+6f871a26bcf9a923baaafe378b08c4a
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# hierarchies {
+lpm_constant11:inst14
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|7lb.(28).cnf
+db|7lb.(28).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+4
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+lpm_constant_1g6
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+lpm_constant12:inst15|lpm_constant:lpm_constant_component
+lpm_constant12:inst37|lpm_constant:lpm_constant_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant12
+# storage
+db|7lb.(30).cnf
+db|7lb.(30).cnf
+# case_insensitive
+# source_file
+lpm_constant12.tdf
+3e1568744976284bd233bc7a5b0f4
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# hierarchies {
+lpm_constant12:inst15
+lpm_constant12:inst37
+}
+# macro_sequence
+
+# end
+# entity
+lpm_ff
+# storage
+db|7lb.(31).cnf
+db|7lb.(31).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_ff.tdf
+46b042d3fd5eb2f17a9dfd3891afd1a
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_AVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_FFTYPE
+DFF
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+NOTHING
+PARAMETER_UNKNOWN
+DEF
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+}
+# hierarchies {
+SLAVE:inst5|lpm_dff1:inst|lpm_ff:lpm_ff_component
+SLAVE:inst6|lpm_dff1:inst|lpm_ff:lpm_ff_component
+SLAVE:inst18|lpm_dff1:inst|lpm_ff:lpm_ff_component
+SLAVE:inst16|lpm_dff1:inst|lpm_ff:lpm_ff_component
+SLAVE:inst20|lpm_dff1:inst|lpm_ff:lpm_ff_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode
+# storage
+db|7lb.(32).cnf
+db|7lb.(32).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_decode.tdf
+bfce37ee9af3768dda7316c867798b
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_DECODES
+256
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+decode_8bf
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+eq3
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+SLAVE:inst5|lpm_decode5:inst2|lpm_decode:lpm_decode_component
+SLAVE:inst6|lpm_decode5:inst2|lpm_decode:lpm_decode_component
+SLAVE:inst18|lpm_decode5:inst2|lpm_decode:lpm_decode_component
+SLAVE:inst16|lpm_decode5:inst2|lpm_decode:lpm_decode_component
+SLAVE:inst20|lpm_decode5:inst2|lpm_decode:lpm_decode_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare
+# storage
+db|7lb.(34).cnf
+db|7lb.(34).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_compare.tdf
+c970ec48c9d7d7f713d7075c8e1a6b2
+7
+# user_parameter {
+lpm_width
+8
+PARAMETER_UNKNOWN
+USR
+LPM_REPRESENTATION
+UNSIGNED
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CHAIN_SIZE
+8
+PARAMETER_UNKNOWN
+DEF
+ONE_INPUT_IS_CONSTANT
+NO
+PARAMETER_UNKNOWN
+DEF
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+CASCADE_CHAIN_LENGTH
+2
+CASCADE_CHAIN_LENGTH
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+cmpr_fig
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+datab7
+-1
+3
+datab6
+-1
+3
+datab5
+-1
+3
+datab4
+-1
+3
+datab3
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# hierarchies {
+SLAVE:inst5|lpm_compare1:inst9|lpm_compare:lpm_compare_component
+SLAVE:inst6|lpm_compare1:inst9|lpm_compare:lpm_compare_component
+SLAVE:inst18|lpm_compare1:inst9|lpm_compare:lpm_compare_component
+SLAVE:inst16|lpm_compare1:inst9|lpm_compare:lpm_compare_component
+SLAVE:inst20|lpm_compare1:inst9|lpm_compare:lpm_compare_component
+}
+# macro_sequence
+
+# end
+# entity
+MASTER
+# storage
+db|7lb.(1).cnf
+db|7lb.(1).cnf
+# case_insensitive
+# source_file
+master.bdf
+51c8f2ad3a1f396d1977f1c4c4efb721
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+MASTER:inst7
+MASTER:inst17
+MASTER:inst4
+MASTER:inst
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter4
+# storage
+db|7lb.(21).cnf
+db|7lb.(21).cnf
+# case_insensitive
+# source_file
+lpm_counter4.tdf
+5c17313c50fd4382fcb05158499637a0
+7
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+}
+# include_file {
+lpm_counter.inc
+c5cfeeabc5f2ab60b3453f6abbc42b41
+}
+# hierarchies {
+lpm_counter4:inst3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter
+# storage
+db|7lb.(35).cnf
+db|7lb.(35).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_counter.tdf
+ea80917e5f6a67b6043b433538e1f4b
+7
+# user_parameter {
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_DIRECTION
+UP
+PARAMETER_UNKNOWN
+USR
+LPM_MODULUS
+0
+PARAMETER_UNKNOWN
+DEF
+LPM_AVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_PORT_UPDOWN
+PORT_UNUSED
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+NOT_GATE_PUSH_BACK
+ON
+NOT_GATE_PUSH_BACK
+USR
+CARRY_CNT_EN
+SMART
+PARAMETER_UNKNOWN
+DEF
+LABWIDE_SCLR
+ON
+PARAMETER_UNKNOWN
+DEF
+USE_NEW_VERSION
+TRUE
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+cntr_04i
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+aclr
+-1
+3
+}
+# hierarchies {
+lpm_counter4:inst3|lpm_counter:lpm_counter_component
+}
+# macro_sequence
+
+# end
+# entity
+cntr_04i
+# storage
+db|7lb.(36).cnf
+db|7lb.(36).cnf
+# case_insensitive
+# source_file
+db|cntr_04i.tdf
+8fccdc3531b4df3519b5c20a06f8ba2
+7
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+aclr
+-1
+3
+}
+# hierarchies {
+lpm_counter4:inst3|lpm_counter:lpm_counter_component|cntr_04i:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant9
+# storage
+db|7lb.(38).cnf
+db|7lb.(38).cnf
+# case_insensitive
+# source_file
+lpm_constant9.tdf
+687a7912c2fa16ea4ffa2de75d0a7fd
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# hierarchies {
+lpm_constant9:inst12
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant7
+# storage
+db|7lb.(39).cnf
+db|7lb.(39).cnf
+# case_insensitive
+# source_file
+lpm_constant7.tdf
+d3c0353c6c65c344b9786e1e2269989b
+7
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant5
+# storage
+db|7lb.(43).cnf
+db|7lb.(43).cnf
+# case_insensitive
+# source_file
+lpm_constant5.tdf
+d7c24fe706f1e2748b5e3750e9caf
+7
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant6
+# storage
+db|7lb.(45).cnf
+db|7lb.(45).cnf
+# case_insensitive
+# source_file
+lpm_constant6.tdf
+1eb3580deca92ce5f29f6a819d1f7
+7
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode0
+# storage
+db|7lb.(48).cnf
+db|7lb.(48).cnf
+# case_insensitive
+# source_file
+lpm_decode0.tdf
+e4792161bd89ed538b81d6a031a2ff4
+7
+# used_port {
+eq4
+-1
+3
+eq17
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode0
+# storage
+db|7lb.(51).cnf
+db|7lb.(51).cnf
+# case_insensitive
+# source_file
+lpm_decode0.tdf
+e4792161bd89ed538b81d6a031a2ff4
+7
+# used_port {
+eq5
+-1
+3
+eq17
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant8
+# storage
+db|7lb.(37).cnf
+db|7lb.(37).cnf
+# case_insensitive
+# source_file
+lpm_constant8.tdf
+b9826c8220c8c332d1494d7d58a224b
+7
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# include_file {
+lpm_constant.inc
+97ffb7e3fef9ce9fce4eff8455d5da5
+}
+# hierarchies {
+lpm_constant8:inst36
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|7lb.(40).cnf
+db|7lb.(40).cnf
+# case_insensitive
+# source_file
+c:|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+5
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+lpm_constant_vf6
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+lpm_constant8:inst36|lpm_constant:lpm_constant_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode0
+# storage
+db|7lb.(56).cnf
+db|7lb.(56).cnf
+# case_insensitive
+# source_file
+lpm_decode0.tdf
+e4792161bd89ed538b81d6a031a2ff4
+7
+# used_port {
+eq17
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# hierarchies {
+lpm_decode0:inst23
+}
+# macro_sequence
+
+# end
+# entity
+7lb
+# storage
+db|7lb.(0).cnf
+db|7lb.(0).cnf
+# case_insensitive
+# source_file
+7lb.bdf
+975118c830b23c7479a8e9d36a24ad8f
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+|
+}
+# macro_sequence
+
+# end
+# complete
+

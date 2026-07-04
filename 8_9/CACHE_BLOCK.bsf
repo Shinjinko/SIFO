@@ -1,0 +1,281 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.1"))
+(symbol
+	(rect 16 16 280 592)
+	(text "CACHE_BLOCK" (rect 5 0 94 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 560 25 572)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "control[7..0]" (rect 0 0 67 14)(font "Arial" (font_size 8)))
+		(text "control[7..0]" (rect 21 27 88 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "address[8..0]" (rect 0 0 75 14)(font "Arial" (font_size 8)))
+		(text "address[8..0]" (rect 21 43 96 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "clk" (rect 0 0 15 14)(font "Arial" (font_size 8)))
+		(text "clk" (rect 21 59 36 73)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64)(line_width 1))
+	)
+	(port
+		(pt 264 32)
+		(output)
+		(text "ram_control[7..0]" (rect 0 0 95 14)(font "Arial" (font_size 8)))
+		(text "ram_control[7..0]" (rect 148 27 243 41)(font "Arial" (font_size 8)))
+		(line (pt 264 32)(pt 248 32)(line_width 3))
+	)
+	(port
+		(pt 264 48)
+		(output)
+		(text "ram_address[8..0]" (rect 0 0 103 14)(font "Arial" (font_size 8)))
+		(text "ram_address[8..0]" (rect 140 43 243 57)(font "Arial" (font_size 8)))
+		(line (pt 264 48)(pt 248 48)(line_width 3))
+	)
+	(port
+		(pt 264 80)
+		(output)
+		(text "cicle_counter[4..0]" (rect 0 0 105 14)(font "Arial" (font_size 8)))
+		(text "cicle_counter[4..0]" (rect 138 75 243 89)(font "Arial" (font_size 8)))
+		(line (pt 264 80)(pt 248 80)(line_width 3))
+	)
+	(port
+		(pt 264 96)
+		(output)
+		(text "TAG_0[4..0]" (rect 0 0 68 14)(font "Arial" (font_size 8)))
+		(text "TAG_0[4..0]" (rect 175 91 243 105)(font "Arial" (font_size 8)))
+		(line (pt 264 96)(pt 248 96)(line_width 3))
+	)
+	(port
+		(pt 264 112)
+		(output)
+		(text "TAG_4[4..0]" (rect 0 0 68 14)(font "Arial" (font_size 8)))
+		(text "TAG_4[4..0]" (rect 175 107 243 121)(font "Arial" (font_size 8)))
+		(line (pt 264 112)(pt 248 112)(line_width 3))
+	)
+	(port
+		(pt 264 128)
+		(output)
+		(text "CELL_DATA_0_0[9..0]" (rect 0 0 127 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_0[9..0]" (rect 116 123 243 137)(font "Arial" (font_size 8)))
+		(line (pt 264 128)(pt 248 128)(line_width 3))
+	)
+	(port
+		(pt 264 160)
+		(output)
+		(text "CELL_DATA_0_1[9..0]" (rect 0 0 127 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_1[9..0]" (rect 116 155 243 169)(font "Arial" (font_size 8)))
+		(line (pt 264 160)(pt 248 160)(line_width 3))
+	)
+	(port
+		(pt 264 176)
+		(output)
+		(text "CELL_DATA_0_2[9..0]" (rect 0 0 127 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_2[9..0]" (rect 116 171 243 185)(font "Arial" (font_size 8)))
+		(line (pt 264 176)(pt 248 176)(line_width 3))
+	)
+	(port
+		(pt 264 192)
+		(output)
+		(text "CELL_DATA_0_3[9..0]" (rect 0 0 127 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_3[9..0]" (rect 116 187 243 201)(font "Arial" (font_size 8)))
+		(line (pt 264 192)(pt 248 192)(line_width 3))
+	)
+	(port
+		(pt 264 208)
+		(output)
+		(text "CELL_DATA_0_4[9..0]" (rect 0 0 127 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_4[9..0]" (rect 116 203 243 217)(font "Arial" (font_size 8)))
+		(line (pt 264 208)(pt 248 208)(line_width 3))
+	)
+	(port
+		(pt 264 224)
+		(output)
+		(text "CELL_DATA_0_5[9..0]" (rect 0 0 127 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_5[9..0]" (rect 116 219 243 233)(font "Arial" (font_size 8)))
+		(line (pt 264 224)(pt 248 224)(line_width 3))
+	)
+	(port
+		(pt 264 240)
+		(output)
+		(text "CELL_DATA_0_6[9..0]" (rect 0 0 127 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_6[9..0]" (rect 116 235 243 249)(font "Arial" (font_size 8)))
+		(line (pt 264 240)(pt 248 240)(line_width 3))
+	)
+	(port
+		(pt 264 256)
+		(output)
+		(text "CELL_DATA_0_7[9..0]" (rect 0 0 127 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_7[9..0]" (rect 116 251 243 265)(font "Arial" (font_size 8)))
+		(line (pt 264 256)(pt 248 256)(line_width 3))
+	)
+	(port
+		(pt 264 272)
+		(output)
+		(text "CELL_DATA_0_8[9..0]" (rect 0 0 127 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_8[9..0]" (rect 116 267 243 281)(font "Arial" (font_size 8)))
+		(line (pt 264 272)(pt 248 272)(line_width 3))
+	)
+	(port
+		(pt 264 288)
+		(output)
+		(text "CELL_DATA_0_9[9..0]" (rect 0 0 127 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_9[9..0]" (rect 116 283 243 297)(font "Arial" (font_size 8)))
+		(line (pt 264 288)(pt 248 288)(line_width 3))
+	)
+	(port
+		(pt 264 304)
+		(output)
+		(text "CELL_DATA_0_10[9..0]" (rect 0 0 134 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_10[9..0]" (rect 109 299 243 313)(font "Arial" (font_size 8)))
+		(line (pt 264 304)(pt 248 304)(line_width 3))
+	)
+	(port
+		(pt 264 320)
+		(output)
+		(text "CELL_DATA_0_11[9..0]" (rect 0 0 134 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_11[9..0]" (rect 109 315 243 329)(font "Arial" (font_size 8)))
+		(line (pt 264 320)(pt 248 320)(line_width 3))
+	)
+	(port
+		(pt 264 336)
+		(output)
+		(text "CELL_DATA_0_12[9..0]" (rect 0 0 134 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_12[9..0]" (rect 109 331 243 345)(font "Arial" (font_size 8)))
+		(line (pt 264 336)(pt 248 336)(line_width 3))
+	)
+	(port
+		(pt 264 352)
+		(output)
+		(text "CELL_DATA_0_13[9..0]" (rect 0 0 134 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_13[9..0]" (rect 109 347 243 361)(font "Arial" (font_size 8)))
+		(line (pt 264 352)(pt 248 352)(line_width 3))
+	)
+	(port
+		(pt 264 368)
+		(output)
+		(text "CELL_DATA_0_14[9..0]" (rect 0 0 134 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_14[9..0]" (rect 109 363 243 377)(font "Arial" (font_size 8)))
+		(line (pt 264 368)(pt 248 368)(line_width 3))
+	)
+	(port
+		(pt 264 384)
+		(output)
+		(text "CELL_DATA_0_15[9..0]" (rect 0 0 134 14)(font "Arial" (font_size 8)))
+		(text "CELL_DATA_0_15[9..0]" (rect 109 379 243 393)(font "Arial" (font_size 8)))
+		(line (pt 264 384)(pt 248 384)(line_width 3))
+	)
+	(port
+		(pt 264 400)
+		(output)
+		(text "TEST[9..0]" (rect 0 0 57 14)(font "Arial" (font_size 8)))
+		(text "TEST[9..0]" (rect 186 395 243 409)(font "Arial" (font_size 8)))
+		(line (pt 264 400)(pt 248 400)(line_width 3))
+	)
+	(port
+		(pt 264 416)
+		(output)
+		(text "TAG_1[4..0]" (rect 0 0 68 14)(font "Arial" (font_size 8)))
+		(text "TAG_1[4..0]" (rect 175 411 243 425)(font "Arial" (font_size 8)))
+		(line (pt 264 416)(pt 248 416)(line_width 3))
+	)
+	(port
+		(pt 264 432)
+		(output)
+		(text "TAG_5[4..0]" (rect 0 0 68 14)(font "Arial" (font_size 8)))
+		(text "TAG_5[4..0]" (rect 175 427 243 441)(font "Arial" (font_size 8)))
+		(line (pt 264 432)(pt 248 432)(line_width 3))
+	)
+	(port
+		(pt 264 448)
+		(output)
+		(text "TAG_2[4..0]" (rect 0 0 68 14)(font "Arial" (font_size 8)))
+		(text "TAG_2[4..0]" (rect 175 443 243 457)(font "Arial" (font_size 8)))
+		(line (pt 264 448)(pt 248 448)(line_width 3))
+	)
+	(port
+		(pt 264 464)
+		(output)
+		(text "TAG_6[4..0]" (rect 0 0 68 14)(font "Arial" (font_size 8)))
+		(text "TAG_6[4..0]" (rect 175 459 243 473)(font "Arial" (font_size 8)))
+		(line (pt 264 464)(pt 248 464)(line_width 3))
+	)
+	(port
+		(pt 264 480)
+		(output)
+		(text "UPDATE_ROW[2..0]" (rect 0 0 112 14)(font "Arial" (font_size 8)))
+		(text "UPDATE_ROW[2..0]" (rect 131 475 243 489)(font "Arial" (font_size 8)))
+		(line (pt 264 480)(pt 248 480)(line_width 3))
+	)
+	(port
+		(pt 264 496)
+		(output)
+		(text "READ_HIT" (rect 0 0 57 14)(font "Arial" (font_size 8)))
+		(text "READ_HIT" (rect 186 491 243 505)(font "Arial" (font_size 8)))
+		(line (pt 264 496)(pt 248 496)(line_width 1))
+	)
+	(port
+		(pt 264 512)
+		(output)
+		(text "TEST_PIN" (rect 0 0 54 14)(font "Arial" (font_size 8)))
+		(text "TEST_PIN" (rect 189 507 243 521)(font "Arial" (font_size 8)))
+		(line (pt 264 512)(pt 248 512)(line_width 1))
+	)
+	(port
+		(pt 264 528)
+		(output)
+		(text "TAG_7[4..0]" (rect 0 0 68 14)(font "Arial" (font_size 8)))
+		(text "TAG_7[4..0]" (rect 175 523 243 537)(font "Arial" (font_size 8)))
+		(line (pt 264 528)(pt 248 528)(line_width 3))
+	)
+	(port
+		(pt 264 544)
+		(output)
+		(text "TAG_3[4..0]" (rect 0 0 68 14)(font "Arial" (font_size 8)))
+		(text "TAG_3[4..0]" (rect 175 539 243 553)(font "Arial" (font_size 8)))
+		(line (pt 264 544)(pt 248 544)(line_width 3))
+	)
+	(port
+		(pt 264 64)
+		(bidir)
+		(text "ram_data[9..0]" (rect 0 0 81 14)(font "Arial" (font_size 8)))
+		(text "ram_data[9..0]" (rect 162 59 243 73)(font "Arial" (font_size 8)))
+		(line (pt 264 64)(pt 248 64)(line_width 3))
+	)
+	(port
+		(pt 264 144)
+		(bidir)
+		(text "data[9..0]" (rect 0 0 53 14)(font "Arial" (font_size 8)))
+		(text "data[9..0]" (rect 190 139 243 153)(font "Arial" (font_size 8)))
+		(line (pt 264 144)(pt 248 144)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 248 560)(line_width 1))
+	)
+)
